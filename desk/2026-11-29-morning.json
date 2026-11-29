@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-29",
+  "scan_type": "morning",
+  "items": [
+    {
+      "headline": "The Democratic wave is set to change abortion laws in several states",
+      "source": "The Washington Post - https://www.washingtonpost.com/politics/2026/11/29/democratic-wave-will-likely-change-abortion-laws-several-states/",
+      "date": "2026-11-29",
+      "claim_summary": "After midterm gains, Democrats in six new trifectas including Minnesota are preparing to codify abortion rights, expand pill access, and reintroduce national legislation, while anti-abortion groups recalibrate defenses.",
+      "mission_relevance": "Direct political push to expand abortion access against Christian ethics on the sanctity of unborn life, framed as response to election results rather than medical or moral necessity.",
+      "limits": "Reports legislative intentions and political analysis; does not establish that proposed changes will pass or that abortion is medically required at any stage.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "2 Palestinians killed, others wounded in Israel's ongoing attacks on Gaza",
+      "source": "Anadolu Agency via Middle East Monitor - https://www.middleeastmonitor.com/20261129-2-palestinians-killed-others-wounded-in-israels-ongoing-attacks-on-gaza/",
+      "date": "2026-11-29",
+      "claim_summary": "Anadolu reports two Palestinians, including a teenager, killed and others wounded by Israeli drone and other strikes in Gaza, describing them as continued violations of a prior ceasefire.",
+      "mission_relevance": "Muslim-source war reporting that centers Palestinian casualties and frames Israeli actions as ceasefire breaches, relevant to just-war ethics, civilian protection, and competing narratives over the Israel-Hamas conflict.",
+      "limits": "Casualty figures and circumstances rely on Gaza medical sources and Anadolu; does not independently verify targets, Hamas involvement, or Israeli military claims.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Iran war live: Tankers hit mines in Hormuz; Yemen’s capital targeted",
+      "source": "Al Jazeera - https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
+      "date": "2026-11-29",
+      "claim_summary": "Al Jazeera live blog reports tankers striking mines in the Strait of Hormuz, Saudi-led coalition strikes on Sanaa, and Iranian claims of a US drone strike on a fishing boat amid ongoing regional fighting.",
+      "mission_relevance": "Muslim-source coverage of multi-front conflict involving Iran, Houthis, and US-aligned forces, raising questions of escalation, civilian impact, and political claims about regional aggression.",
+      "limits": "Live updates mix official statements from multiple parties; attribution of mines and strikes remains contested; does not establish overall strategic intent or full casualty verification.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "Battered by the Midterms, Abortion Foes Turn the Screws on the GOP",
+      "source": "Mother Jones - https://www.motherjones.com/politics/2026/11/battered-by-the-midterms-abortion-foes-turn-the-screws-on-the-gop/",
+      "date": "2026-11-16",
+      "claim_summary": "Susan B. Anthony Pro-Life America called midterm results a disaster for the unborn and is pressing Republicans to block FDA rules allowing telehealth mifepristone and force safety reforms.",
+      "mission_relevance": "Left-leaning outlet reporting pro-life groups' response to electoral losses, highlighting internal debates on abortion policy, medication abortion, and GOP accountability.",
+      "limits": "Frames pro-life advocacy critically; does not present clinical safety data on mifepristone or full context of state-level election outcomes.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "How state abortion rights ballot measures did in the 2026 midterms",
+      "source": "Vox - https://www.vox.com/policy/509116/abortion-reproductive-rights-midterms-democrats-republicans-pregnancy",
+      "date": "2026-11-04",
+      "claim_summary": "Voters in Missouri, Nevada, and Virginia backed abortion-rights measures, adding to states with post-Roe protections, while Idaho rejected a measure; Vox notes strategic divides over viability limits.",
+      "mission_relevance": "Progressive framing of abortion ballot outcomes as popular victories that expand access, relevant to state-level ethics debates and the gap between viability language and unrestricted abortion.",
+      "limits": "Political analysis; does not address fetal development science or long-term demographic effects of the measures.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "Minnesota abortion laws face novel constitutional challenge at US appeals court",
+      "source": "Reuters - https://www.reuters.com/legal/government/minnesota-abortion-laws-face-novel-constitutional-challenge-us-appeals-court-2026-11-19/",
+      "date": "2026-11-19",
+      "claim_summary": "An Eighth Circuit panel heard arguments on whether Minnesota's no-limit abortion statutes amount to state-sanctioned murder and violate pregnant women's constitutional rights regarding the unborn.",
+      "mission_relevance": "Local Minnesota legal challenge testing unrestricted abortion against due-process and parental-relationship claims, directly opposing Christian ethics on life from conception.",
+      "limits": "Oral arguments only; no ruling issued; plaintiffs' theory is novel and was dismissed below.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "New year, new majorities: The Minnesota players to watch",
+      "source": "Star Tribune - https://www.startribune.com/hot-dish-mn-political-players-to-watch/601923389",
+      "date": "2026-11-23",
+      "claim_summary": "With a DFL trifecta under Governor-elect Amy Klobuchar, Star Tribune profiles key legislators and notes pressures around taxes, AI, and social policy after the midterm sweep.",
+      "mission_relevance": "Local political realignment that positions Minnesota to advance abortion, gender, and other policies opposing traditional Christian ethics, amid ongoing fraud and immigration debates.",
+      "limits": "Profiles intentions and power dynamics; does not detail specific bills or outcomes on life issues.",
+      "suggested_action": "candidate"
+    }
+  ]
+}
