@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-30",
+  "scan_type": "morning",
+  "items": [
+    {
+      "headline": "The Democratic wave is set to change abortion laws in several states",
+      "source": "The Washington Post - https://www.washingtonpost.com/politics/2026/11/29/democratic-wave-will-likely-change-abortion-laws-several-states/",
+      "date": "2026-11-29",
+      "claim_summary": "After midterm gains giving Democrats new trifectas in six states including Minnesota, lawmakers are preparing to codify abortion rights, expand pill access and shield laws, and push to end the Hyde Amendment federally.",
+      "mission_relevance": "Direct expansion of abortion access and public funding of the procedure after electoral shifts, opposing Christian ethics on the sanctity of unborn life.",
+      "limits": "Reports planned bills and political intent; does not establish that measures will pass or survive court challenges. Relies on statements from advocacy groups and lawmakers.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Minnesota DFL lawmakers renew push for Equal Rights Amendment that includes abortion and gender identity",
+      "source": "MinnPost / Axios Twin Cities - https://www.minnpost.com/community-voices/2026/11/lets-finally-get-the-inclusive-era-initiative-on-the-ballot-in-minnesota/",
+      "date": "2026-11-23",
+      "claim_summary": "With a new DFL trifecta including Governor-elect Amy Klobuchar, advocates relaunch a constitutional amendment barring discrimination on sex (including pregnancy outcomes) and gender identity, aiming for the 2028 ballot.",
+      "mission_relevance": "Minnesota-specific effort to enshrine abortion access and gender-identity protections in the state constitution, conflicting with biblical anthropology and protections for unborn children.",
+      "limits": "Final ballot language not locked; governor’s signature not required but support is sought. Prior 2024 effort stalled on wording. Opponents note potential conflicts with religious liberty and single-sex spaces.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "Israel approves limited pilot of International Stabilization Force in Gaza with sole mission to disarm Hamas",
+      "source": "Al Jazeera / Reuters - https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas",
+      "date": "2026-11-30",
+      "claim_summary": "Israel’s cabinet cleared an initial pilot of the US-backed ISF into Gaza limited to disarming Hamas; Hamas spokesperson Hazem Kassem said the group remains committed to the ceasefire and disarmament roadmap while calling for a Palestinian technocratic body and end to blockade.",
+      "mission_relevance": "Ongoing war and contested ceasefire claims involving Islamist actors; Muslim-source framing emphasizes Israeli restrictions and continued casualties while Hamas asserts compliance.",
+      "limits": "Deployment timeline, troop numbers, and participating countries remain incomplete. Claims of daily Israeli strikes and exact casualty counts since October 2025 are contested. Hamas commitment is a statement, not verified action.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Anti-trans parents tell the Supreme Court to give them a right that no one else has",
+      "source": "Vox - https://www.vox.com/politics/511510/supreme-court-trans-homelessness-international-partners-ferguson",
+      "date": "2026-11-30",
+      "claim_summary": "Vox frames International Partners for Ethical Care v. Ferguson (to be heard Dec. 7) as an attack on a Washington law giving the state a short window to assess homeless transgender youth before parental notification, arguing the Court may invent special standing rules for anti-trans parents.",
+      "mission_relevance": "Left-leaning outlet treats parental authority over gender-confused minors and biological sex as illegitimate, advancing progressive framing against Christian teaching on sex and family.",
+      "limits": "Opinion analysis of a pending case; lower courts dismissed for lack of standing. Does not establish how the Court will rule or the full statutory text’s application in practice.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Why the Midterms Were So Painful for Trans People",
+      "source": "The Nation - https://www.thenation.com/article/politics/trans-rights-midterm-elections/",
+      "date": "2026-11-20",
+      "claim_summary": "The Nation argues that Democratic midterm victories still harmed transgender people because some Democratic candidates campaigned on restricting transgender rights, treating them as a political liability.",
+      "mission_relevance": "Progressive outlet prioritizes transgender identity claims over biological sex and parental rights, illustrating the cultural conflict with Christian ethics on male and female.",
+      "limits": "Opinion piece; does not quantify candidate positions or voter motivations with primary data. Selective focus on certain Democratic races.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "U.S. abstains from U.N. resolution on violence against women over abortion references",
+      "source": "Jezebel - https://www.jezebel.com/no-intl-right-to-abortion-u-s-abstains-from-u-n-resolution-to-address-violence-against-women-girls",
+      "date": "2026-11-20",
+      "claim_summary": "Jezebel reports the United States abstained from a U.N. Third Committee draft on violence against women and girls because it referenced “safe abortion” and “sexual and reproductive health,” stating there is no international right to abortion.",
+      "mission_relevance": "Feminist outlet criticizes a position consistent with protecting the unborn, framing the abstention as opposition to women’s rights.",
+      "limits": "Reports U.S. explanation; does not establish the full text of the resolution or voting breakdown. Opinion framing of the policy.",
+      "suggested_action": "hold"
+    }
+  ]
+}
