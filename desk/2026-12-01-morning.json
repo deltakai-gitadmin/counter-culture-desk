@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-01",
+  "scan_type": "morning",
+  "items": [
+    {
+      "headline": "Polish president vetoes abortion bills, preserving near-total ban",
+      "source": "Reuters - https://www.reuters.com/world/polish-president-vetoes-abortion-bills-preserving-near-total-ban-2026-11-30/",
+      "date": "2026-11-30",
+      "claim_summary": "President Karol Nawrocki vetoed two bills that would have allowed abortions for foetal abnormalities and decriminalized assistance in obtaining an abortion, citing the constitutional right to life.",
+      "mission_relevance": "Direct conflict over abortion ethics: one side frames the veto as protection of unborn life and disabled persons; the other as an attack on women's autonomy. Aligns with mission focus on abortion claims that fail Christian ethics of life.",
+      "limits": "Does not establish the medical accuracy of 'foetal abnormality' diagnoses, long-term outcomes for disabled children, or comparative maternal health data. Political motives of all parties remain contested.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Poland\u2019s president blocks bid to ease restrictions on abortion",
+      "source": "Al Jazeera - https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion",
+      "date": "2026-11-30",
+      "claim_summary": "Al Jazeera reports Nawrocki's veto of bills easing Poland's near-total abortion ban, framing it as blocking women's right to control their bodies while noting the prior PiS government's restrictions.",
+      "mission_relevance": "Muslim-source coverage of a Christian-majority country's abortion policy; useful for tracking framing of life protections as oppression.",
+      "limits": "Does not independently verify constitutional claims or medical necessity arguments; relies on Reuters/AFP wire copy. Does not address Polish bishops' stated position.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "St. Paul Public Schools under federal investigation for gender inclusion policy",
+      "source": "MPR News - https://www.mprnews.org/story/2026/11/20/st-paul-schools-gender-inclusion-policy-under-federal-investigation",
+      "date": "2026-11-20",
+      "claim_summary": "U.S. Department of Education is investigating St. Paul Public Schools, alleging its gender inclusion policy conceals a child's gender identity from parents in violation of pupil rights and privacy laws.",
+      "mission_relevance": "Local Minnesota case on gender ideology in schools versus parental authority and biological sex; core mission topic of culture claims opposing Christian anthropology of male and female.",
+      "limits": "Investigation is ongoing; does not establish that the policy violates statute or that any specific harm occurred. District claims compliance.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Bill Maher criticizes \u2018Queers for Palestine\u2019 shirts, claims activists have \u2018not done the work\u2019",
+      "source": "Fox News - https://www.foxnews.com/media/bill-maher-criticizes-queers-palestine-shirts-claims-activists-not-done-work",
+      "date": "2026-11-30",
+      "claim_summary": "Bill Maher called 'Queers for Palestine' activists ignorant of how Islamist groups treat LGBTQ people, citing State Department reports of Hamas hostility in Gaza.",
+      "mission_relevance": "Highlights contradiction between progressive gender/sexuality advocacy and Islamist political claims; relevant to culture and Muslim-source politics that oppose Christian ethics on sexuality and life.",
+      "limits": "Maher's commentary is opinion. Does not quantify treatment of LGBTQ people under Hamas or PA, nor prove activist motives. State Department reports are cited but not reproduced.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "Israeli attacks on women and girls meant \u2018to destroy life\u2019 in Gaza: Amnesty",
+      "source": "Al Jazeera - https://www.aljazeera.com/news/2026/11/27/israeli-attacks-on-women-and-girls-meant-to-destroy-life-in-gaza-amnesty",
+      "date": "2026-11-27",
+      "claim_summary": "Amnesty International claims Israel is targeting women and girls in Gaza to prevent births and destroy Palestinian life, labeling it genocide under the UN Convention.",
+      "mission_relevance": "Priority Muslim-source framing of the Israel-Hamas war as reproductive genocide; mission requires fact-checking war claims that invert Christian just-war and life ethics.",
+      "limits": "Amnesty's genocide finding is contested; relies on Gaza Health Ministry data (Hamas-run) without independent verification of intent. Does not address Hamas use of civilian infrastructure or October 7 atrocities.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Shapiro vows to put abortion rights in Pennsylvania\u2019s Constitution",
+      "source": "Fox News - https://www.foxnews.com/politics/shapiro-vows-put-abortion-rights-pennsylvania-constitution-critics-push-back",
+      "date": "2026-11-29",
+      "claim_summary": "Pennsylvania Gov. Josh Shapiro pledged to codify abortion rights into the state constitution after Democrats secured a trifecta, framing it as protecting women's rights against federal threats.",
+      "mission_relevance": "State-level push to constitutionalize abortion access post-midterms; directly relevant to abortion politics opposing the protection of unborn life.",
+      "limits": "Does not detail the exact amendment language, viability limits, or parental consent provisions. Political feasibility remains untested.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "\u2019No Int\u2019l Right to Abortion\u2019: U.S. Abstains From U.N. Resolution to Address Violence Against Women & Girls",
+      "source": "Jezebel - https://www.jezebel.com/no-intl-right-to-abortion-u-s-abstains-from-u-n-resolution-to-address-violence-against-women-girls",
+      "date": "2026-11-20",
+      "claim_summary": "The U.S. abstained from a UN Third Committee resolution on violence against women and girls because the draft referenced 'safe abortion' and 'sexual and reproductive health,' which the administration rejects as an international right.",
+      "mission_relevance": "Progressive outlet framing of U.S. refusal to treat abortion as a human right; useful for tracking left-leaning claims that equate opposition to abortion with failure to protect women.",
+      "limits": "Does not quote the full U.S. statement or the resolution text. Abstention is not a vote against the resolution's core anti-violence provisions.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "Why the Midterms Were So Painful for Trans People",
+      "source": "The Nation - https://www.thenation.com/article/politics/trans-rights-midterm-elections/",
+      "date": "2026-11-20",
+      "claim_summary": "The Nation argues Democrats sacrificed transgender rights during the midterms by opposing males in girls' sports and gender-affirming care, causing pain to the trans community.",
+      "mission_relevance": "Priority progressive outlet advancing gender ideology claims that conflict with biological sex and parental rights; core culture topic for the mission.",
+      "limits": "Opinion piece. Does not quantify electoral impact of specific ads or prove that Democratic positions caused harm beyond political disappointment. Ballot measures cited are selective.",
+      "suggested_action": "hold"
+    }
+  ]
+}
