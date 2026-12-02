@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "headline": "Pope Leo decries 'racist' arson attacks by Israeli settlers on Palestinian Christian churches",
+      "source": "Reuters https://www.reuters.com/world/middle-east/pope-leo-urges-religious-freedom-palestinian-christians-after-church-attacks-2026-12-02/",
+      "date": "2026-12-02",
+      "claim_summary": "Pope Leo XIV condemned arson attacks on churches in Taybeh and Aboud in the West Bank as racist and anti-Christian and appealed for religious freedom for Palestinian Christians.",
+      "mission_relevance": "Documents direct attacks on Christian places of worship in the Holy Land, relevant to awareness of anti-Christian violence amid regional conflict.",
+      "limits": "Does not establish the identities or full motives of the attackers beyond settler involvement, nor the long-term Israeli government response beyond initial condemnations.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Minnesota DFL lawmakers renew push for Equal Rights Amendment covering abortion and gender identity",
+      "source": "Axios Twin Cities https://www.axios.com/local/twin-cities/2026/11/12/minnesota-equal-rights-amendment-2028-ballot-legislature",
+      "date": "2026-11-12",
+      "claim_summary": "With expanded DFL majorities after the 2026 midterms, lawmakers and advocates plan to advance a constitutional amendment for the 2028 ballot that would prohibit discrimination based on race, sex including pregnancy outcomes, gender identity, and sexual orientation.",
+      "mission_relevance": "Seeks to embed legal abortion ('pregnancy outcomes') and gender ideology into the state constitution, conflicting with Christian ethics on the sanctity of life and biological reality of sex.",
+      "limits": "Final ballot language remains subject to legislative agreement; does not establish that the measure will pass either chamber or win voter approval.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "The Democratic wave is set to change abortion laws in several states",
+      "source": "The Washington Post https://www.washingtonpost.com/politics/2026/11/29/democratic-wave-will-likely-change-abortion-laws-several-states/",
+      "date": "2026-11-29",
+      "claim_summary": "Democratic gains in multiple states after the midterms position lawmakers to codify abortion rights, expand access to abortion pills, and pursue federal protections.",
+      "mission_relevance": "Political effort to expand legal abortion in the wake of Dobbs, opposing Christian ethical claims requiring protection of unborn human life.",
+      "limits": "Does not establish enacted texts or final outcomes; reporting notes abortion was secondary to economic concerns for many voters.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "Reproductive health providers say workforce shortage worsened by abortion bans",
+      "source": "Stateline https://stateline.org/2026/11/25/reproductive-health-providers-say-workforce-shortage-worsened-by-abortion-bans/",
+      "date": "2026-12-02",
+      "claim_summary": "A new Urban Institute-led report based on interviews asserts that state abortion bans have exacerbated shortages of reproductive health providers, especially in rural areas.",
+      "mission_relevance": "Advances a narrative that pro-life laws harm broader healthcare access; relevant for testing against primary data on maternal outcomes and provider distribution.",
+      "limits": "Qualitative interviews in 13 states; does not establish quantified causality separate from pre-existing rural shortages, training pipelines, or other policy factors.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Israeli fire kills five in Gaza despite approval of limited foreign peacekeepers",
+      "source": "Reuters https://www.reuters.com/world/middle-east/israeli-fire-kills-four-gaza-despite-deal-send-foreign-peacekeepers-2026-12-01/",
+      "date": "2026-12-01",
+      "claim_summary": "Gaza health officials reported at least five Palestinians killed in Israeli strikes on December 1 as Israel approved a pilot deployment of foreign peacekeepers under the U.S. plan.",
+      "mission_relevance": "Ongoing claims from the Israel-Hamas conflict involving civilian casualties and ceasefire implementation; requires verification of targeting and numbers against combatant status.",
+      "limits": "Casualty figures originate from Hamas-controlled health authorities; does not establish whether those killed were combatants or the full operational context.",
+      "suggested_action": "research"
+    }
+  ]
+}
