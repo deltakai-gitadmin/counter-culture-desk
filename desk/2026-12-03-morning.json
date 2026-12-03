@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-03",
+  "scan_type": "morning",
+  "items": [
+    {
+      "headline": "Voters approved constitutional abortion rights in Nevada and Virginia, defeated repeal in Missouri and statutory right in Idaho",
+      "source": "Ballotpedia https://ballotpedia.org/Results_for_ballot_measures_related_to_abortion_policy,_2026",
+      "date": "2026-12-03",
+      "claim_summary": "In the November 2026 election, Nevada and Virginia voters approved constitutional amendments establishing rights to abortion until viability or third trimester with exceptions; Missouri voters defeated a legislative measure that would have repealed the 2024 constitutional right to reproductive freedom, prohibited most abortions, and banned gender transition procedures for minors; Idaho voters defeated a citizen-initiated statute for a right to abortion until viability.",
+      "mission_relevance": "Directly engages abortion policy and the status of the unborn, a core Christian ethics issue; progressive framing treats these as victories for 'reproductive freedom' against restrictions grounded in the value of prenatal life.",
+      "limits": "Results record vote outcomes and legal text; they do not establish the moral or biblical status of the unborn, long-term public health effects, or that the measures resolve competing claims about life. Missouri measure bundled abortion repeal with a minor gender-care ban.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Winter rains flood Gaza tents and hospitals; Al Jazeera attributes deaths and hardship to Israeli aid curbs",
+      "source": "Al Jazeera https://www.aljazeera.com/news-analysis/2026/12/3/tragedy-rains-flood-tents-hospitals-in-gaza-amid-israeli-aid-curbs ; Reuters https://www.reuters.com/world/middle-east/battered-tent-gaza-father-struggles-shelter-family-winter-rains-2026-12-03/",
+      "date": "2026-12-03",
+      "claim_summary": "Heavy rains flooded displacement tents and some hospital wards in Gaza; Al Jazeera and local authorities report over 20,000 tents damaged and at least one child death, framing the crisis as the result of Israeli restrictions on shelter materials and prior 'genocidal' destruction; Reuters notes COGAT claims more than 103,000 tents entered with 67,000 approved but not yet delivered, and both sides dispute numbers and causation.",
+      "mission_relevance": "Muslim-source and related reporting on the Israel-Gaza war advances selective causality that places sole or primary blame on Israel while minimizing Hamas governance, tunnel networks, and prior infrastructure destruction; relevant to truth-seeking on war claims and Christian ethics of justice and mercy.",
+      "limits": "Does not independently verify exact tent counts or prove that specific deaths resulted solely from aid policy rather than war conditions, sewage infrastructure damage, Hamas diversion of materials, or natural weather. Gaza Government Media Office figures are Hamas-linked; Israeli COGAT figures are also contested. No primary forensic attribution for the reported child death.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "DOJ opinion: schools cannot hide students’ gender identity or gender-ideology curriculum from parents under FERPA and PPRA",
+      "source": "U.S. Department of Justice https://www.justice.gov/opa/pr/justice-department-opinion-reaffirms-parents-right-know-about-their-childrens-gender",
+      "date": "2026-12-02",
+      "claim_summary": "The Department of Justice Office of Legal Counsel concluded that schools may not invoke FERPA to conceal a student’s social transition or preferred pronouns from parents, nor refuse to inform parents about curriculum involving sexuality or gender ideology under the PPRA; state or local policies contradicting these parental rights are unlawful, and the Education Department may withhold funding.",
+      "mission_relevance": "Addresses 'pro-woke' and gender-ideology practices that separate children from parents, contrary to biblical teaching on parental authority and the created order of male and female.",
+      "limits": "This is a legal opinion of the Office of Legal Counsel, not a judicial ruling; it does not adjudicate medical evidence on gender dysphoria, desistance rates, or the safety and efficacy of social or medical transition.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "The Nation: USAID cuts are part of a 'war on children' causing hundreds of thousands of modeled deaths",
+      "source": "The Nation https://www.thenation.com/article/society/war-on-children-usaid-cuts/",
+      "date": "2026-12-03",
+      "claim_summary": "The article argues that Republican policies, including USAID funding cuts, constitute a 'war on children' and cites models estimating more than half a million child deaths in the first year after cuts, with projections of millions more by 2030 if reductions continue.",
+      "mission_relevance": "Left-leaning framing of foreign-aid policy as deliberate cruelty; raises questions of truthfulness in presenting modeled projections as established fact and of Christian ethics regarding the poor and the use of state power.",
+      "limits": "Relies on peer-reviewed models (e.g., Lancet) and real-time counters (Boston University Impact Counter) that attribute excess mortality to funding cuts; these are projections and estimates, not audited counts of named individuals. Trump administration officials have disputed that children died as a direct result. Other factors (local health systems, concurrent disease, prior trends) are not fully isolated.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Anoka-Hennepin teachers scramble as board deadlocks on ethnic-studies materials under new Minnesota standards",
+      "source": "Star Tribune https://www.startribune.com/anoka-hennepin-minnesota-social-studies-standards/601918075",
+      "date": "2026-11-20",
+      "claim_summary": "Minnesota’s revised social-studies standards embed ethnic studies; Minnesota’s largest district deadlocked on purchasing updated textbooks, leaving teachers to improvise with older materials and free resources. Supporters describe the standards as adding context; critics call the approach divisive and race-centered.",
+      "mission_relevance": "Local Minnesota implementation of identity-based curriculum that progressive advocates defend and traditionalists see as distorting history and undermining shared civic and Christian-ethical formation of students.",
+      "limits": "Reports the deadlock and the existence of the standards; does not quote primary textbook passages or prove every classroom lesson is ideological. Implementation remains incomplete as of the reporting date.",
+      "suggested_action": "hold"
+    }
+  ]
+}
