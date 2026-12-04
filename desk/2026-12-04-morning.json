@@ -1,1 +1,68 @@
-PLACEHOLDER_DESK
+{
+  "date": "2026-12-04",
+  "items": [
+    {
+      "headline": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
+      "source": "Al Jazeera - https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza",
+      "date": "2026-12-04",
+      "claim_summary": "UN Secretary-General Antonio Guterres states that Israeli restrictions on essential supplies continue to severely hamper relief efforts amid storms flooding tents and killing children in Gaza.",
+      "mission_relevance": "Muslim-source framing of the Israel-Hamas conflict that prioritizes accusations against Israel while noting Hamas remains armed and has not disarmed under the ceasefire plan; relevant to war claims and anti-Israel narratives.",
+      "limits": "Does not establish the full operational context of border controls or Hamas diversion of aid; relies on UN statements and local reports without independent verification of casualty or restriction details.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "MSHSL discusses amendment to bylaws regarding transgender athletes",
+      "source": "InForum / Star Tribune reporting - https://www.inforum.com/sports/prep/mshsl-votes-to-amend-bylaws-regarding-transgender-athletes",
+      "date": "2026-12-03",
+      "claim_summary": "The Minnesota State High School League board advanced discussion of a bylaw amendment requiring students in sex-separated sports to participate consistent with biological sex at birth rather than gender identity.",
+      "mission_relevance": "Local Minnesota culture and education policy on sex and sports; touches Christian ethics of created male and female distinction against gender ideology in schools.",
+      "limits": "Proposal still requires Representative Assembly vote in May; does not quantify numbers of transgender athletes or document specific harms from current policy.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "The HHS Review on Pediatric Gender Dysphoria — A Call for Course Correction",
+      "source": "New England Journal of Medicine - https://www.nejm.org/doi/full/10.1056/NEJMpv2518710",
+      "date": "2026-11-25",
+      "claim_summary": "Psychiatrist Kathleen McDeavitt argues that evidence for puberty blockers, cross-sex hormones, and surgeries in minors is weak, with uncertain benefits and documented potential harms, supporting the HHS review.",
+      "mission_relevance": "Scholarly pushback against pediatric medical transition, relevant to science claims that conflict with Christian anthropology of the body and sex.",
+      "limits": "Points-of-view article, not a new study; competing NEJM piece questions the HHS report; does not resolve long-term outcome data.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Trump EEOC Pick Won’t Say If Women Can Be Fired for IUDs, IVF",
+      "source": "The Intercept - https://theintercept.com/2026/12/03/trump-eeoc-zandi-women-iud-ivf-abortion/",
+      "date": "2026-12-03",
+      "claim_summary": "EEOC nominee Matthew Zandi refused to answer whether workers can be fired for having an abortion or using IUDs, or whether they are entitled to accommodations for IVF under the Pregnant Workers Fairness Act.",
+      "mission_relevance": "Left-leaning outlet framing of reproductive and abortion-related employment protections as contested; relevant to abortion politics and progressive claims about workplace rights.",
+      "limits": "Nominee declined to answer citing ongoing litigation; does not establish current legal status or actual firings.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "The Democratic wave is set to change abortion laws in several states",
+      "source": "The Washington Post - https://www.washingtonpost.com/politics/2026/11/29/democratic-wave-will-likely-change-abortion-laws-several-states/",
+      "date": "2026-11-29",
+      "claim_summary": "After midterm gains, Democrats in several states with new trifectas are preparing to expand abortion access, codify rights, and increase availability of abortion pills.",
+      "mission_relevance": "Post-election abortion politics; progressive and mainstream framing of expanded abortion as a priority, opposed to Christian ethics on the unborn.",
+      "limits": "Prospective reporting on legislative intentions; does not confirm enacted laws or quantify effects on abortion rates.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Minnesota abortion laws face novel constitutional challenge at US appeals court",
+      "source": "Reuters - https://www.reuters.com/legal/government/minnesota-abortion-laws-face-novel-constitutional-challenge-us-appeals-court-2026-11-19/",
+      "date": "2026-11-19",
+      "claim_summary": "The Eighth Circuit heard arguments on a lawsuit claiming Minnesota's laws permitting abortion at any stage amount to state-sanctioned murder and violate pregnant women's constitutional rights to a relationship with their unborn child.",
+      "mission_relevance": "Local Minnesota abortion litigation testing expansive state laws against parental and due-process claims; directly relevant to abortion ethics and state policy.",
+      "limits": "Oral arguments only; no ruling issued; district court previously dismissed on standing and pleading defects.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "Why the Midterms Were So Painful for Trans People",
+      "source": "The Nation - https://www.thenation.com/article/politics/trans-rights-midterm-elections/",
+      "date": "2026-11-20",
+      "claim_summary": "Despite Democratic gains, the piece argues midterms were painful for transgender people because some Democratic candidates ran anti-trans campaigns and ballot measures attacked trans rights.",
+      "mission_relevance": "Progressive/pro-woke outlet framing of gender ideology setbacks as injustice; relevant to culture-war claims opposing binary sex distinctions.",
+      "limits": "Opinion-style analysis; does not provide comprehensive data on all ballot outcomes or voter motivations.",
+      "suggested_action": "hold"
+    }
+  ]
+}
