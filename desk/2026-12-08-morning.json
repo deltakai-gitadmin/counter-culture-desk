@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-08",
+  "items": [
+    {
+      "headline": "Supreme Court hears parents' challenge to Washington law on shelters and transgender runaway youth",
+      "source": "Fox News / The Washington Post / CBS News / Christian Post (https://www.foxnews.com/politics/alito-flips-script-kagan-supreme-court-showdown-over-transgender-laws ; https://www.washingtonpost.com/politics/2026/12/07/supreme-court-wrestles-with-parents-right-challenge-law-involving-runaway-trans-minors/ ; https://www.cbsnews.com/news/supreme-court-parents-washington-laws-runaway-youth/ ; https://www.christianpost.com/news/supreme-court-weighs-washingtons-shelter-sex-change-referral-law.html)",
+      "date": "2026-12-07",
+      "claim_summary": "The Supreme Court heard oral arguments in a case testing whether parents have standing to challenge Washington state laws that allow youth shelters to withhold parental notification when runaway minors seek gender-transition-related care.",
+      "mission_relevance": "Directly engages parental rights, biological sex, and the ethics of facilitating medical interventions on minors without parental knowledge, a core contest over Christian anthropology of the body and family authority.",
+      "limits": "The argument focused on standing rather than the merits of the laws; no ruling has issued; parents’ children have not themselves used the shelter provisions.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Israeli attacks on women and girls meant ‘to destroy life’ in Gaza: Amnesty",
+      "source": "Al Jazeera (https://www.aljazeera.com/news/2026/11/27/israeli-attacks-on-women-and-girls-meant-to-destroy-life-in-gaza-amnesty)",
+      "date": "2026-11-27",
+      "claim_summary": "Amnesty International asserts that Israeli operations have sought to prevent births in Gaza by targeting women and girls, destroying fertility clinics, and denying maternal care, framing the acts as genocidal.",
+      "mission_relevance": "Central Muslim-source and left-aligned framing of the Gaza war as reproductive genocide; requires fact-checking against Christian just-war criteria, civilian-protection standards, and competing casualty data.",
+      "limits": "Relies on Gaza Health Ministry figures and Amnesty’s interpretation; does not establish specific intent to prevent births as a policy goal independent of military targeting; contested by Israel.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "UN experts say Israel's impunity fuels violence against Palestinian women and girls",
+      "source": "Middle East Eye (https://www.middleeasteye.net/live-blog/live-blog-update/un-experts-say-israels-impunity-fuels-violence-against-palestinian-women)",
+      "date": "2026-12-05",
+      "claim_summary": "UN experts condemned reported reproductive violence, sexual abuse, and denial of care to Palestinian women and girls, linking it to Israeli impunity and prior ICJ provisional measures under the Genocide Convention.",
+      "mission_relevance": "Extends the reproductive-genocide narrative from Muslim-aligned outlets; touches on the ethics of war, protection of the vulnerable, and selective application of international law.",
+      "limits": "Statement is advocacy based on continuing reports rather than a completed judicial finding; does not quantify or independently verify specific incidents.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Polish president vetoes abortion bills, preserving near-total ban",
+      "source": "Reuters (https://www.reuters.com/world/polish-president-vetoes-abortion-bills-preserving-near-total-ban-2026-11-30/)",
+      "date": "2026-11-30",
+      "claim_summary": "President Karol Nawrocki vetoed bills that would have allowed abortions for foetal abnormalities and decriminalized assistance in obtaining abortions, citing the constitutional right to life.",
+      "mission_relevance": "European test of abortion law against a near-total ban; illustrates political contest over the unborn and the limits of progressive majorities.",
+      "limits": "Veto preserves existing statutory limits (rape, incest, life/health of mother); does not address enforcement data or public-health outcomes.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "CDC skips abortion report again, disappointing pro-lifers",
+      "source": "Christian Post (https://www.christianpost.com/news/cdc-skips-abortion-report-again-disappointing-pro-lifers.html)",
+      "date": "2026-12-07",
+      "claim_summary": "The CDC has again failed to release its annual abortion surveillance report, leaving 2022 as the most recent federal data set.",
+      "mission_relevance": "Affects the factual basis for assessing post-Dobbs abortion numbers and trends; relevant to truth-seeking on a core life issue.",
+      "limits": "Agency states it is coordinating next steps; no claim of deliberate suppression is established in the reporting.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Democrats are coming for Hyde and state pro-life laws",
+      "source": "Washington Examiner (https://www.washingtonexaminer.com/restoring-america/4821964/democrats-hyde-amendment-state-pro-life-laws/)",
+      "date": "2026-12-04",
+      "claim_summary": "With Democratic majorities, leaders plan to advance the Women’s Health Protection Act and EACH Act to codify broad abortion access and eliminate the Hyde Amendment’s funding restrictions.",
+      "mission_relevance": "Direct federal challenge to state-level protections for the unborn and to long-standing conscience-funding limits.",
+      "limits": "Prospective legislative agenda; passage is not guaranteed and depends on further votes and potential procedural hurdles.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "UN Security Council demands end to attacks on hospitals in war",
+      "source": "Al Jazeera (https://www.aljazeera.com/news/2026/12/8/un-security-council-demands-end-to-attacks-on-hospitals-in-war)",
+      "date": "2026-12-08",
+      "claim_summary": "The Security Council adopted a resolution (US and Russia abstaining) calling for an end to attacks on hospitals, ambulances, and medical workers, citing incidents in Gaza, Ukraine, Sudan, and Lebanon.",
+      "mission_relevance": "War-ethics framing that highlights civilian medical infrastructure; useful for testing consistency of international-law claims across conflicts.",
+      "limits": "Resolution is hortatory; does not adjudicate specific violations or establish responsibility for individual strikes.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "Germany’s Alice Schwarzer reflects on 50 years of feminism as magazine Emma closes",
+      "source": "Reuters (https://www.reuters.com/lifestyle/germanys-alice-schwarzer-reflects-50-years-feminism-magazine-emma-closes-2026-12-04/)",
+      "date": "2026-12-04",
+      "claim_summary": "Longtime feminist Alice Schwarzer closes Emma magazine after five decades and criticizes both Islam’s treatment of women and aspects of contemporary transgender ideology as denying biological facts.",
+      "mission_relevance": "Illustrates internal feminist fractures over sex-based rights, Islam, and gender ideology—relevant to cultural claims that collide with Christian teaching on sex and truth.",
+      "limits": "Personal reflection; does not establish broader movement consensus or empirical outcomes of the policies she critiques.",
+      "suggested_action": "hold"
+    }
+  ]
+}
