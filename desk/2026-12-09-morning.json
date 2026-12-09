@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-09",
+  "scan_type": "morning",
+  "items": [
+    {
+      "headline": "Democrats detail sweeping abortion-rights bill planned for new Congress",
+      "source": "Stateline (https://stateline.org/2026/12/08/democrats-detail-sweeping-abortion-rights-bill-planned-for-new-congress/)",
+      "date": "2026-12-08",
+      "claim_summary": "Rep. Ayanna Pressley reintroduced the Abortion Justice Act, which would require federally funded entities to provide or refer for abortions and allocate $350 million annually for abortion access, training, and related costs.",
+      "mission_relevance": "Direct legislative push to expand and fund abortion, opposing Christian ethical claims on the sanctity of unborn life and limits on public funding for elective abortion.",
+      "limits": "Bill text not fully analyzed here; Republican response not obtained by the outlet; does not establish passage or immediate effect given lack of filibuster-proof majority.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "27 independent clinics shuttered in 2026, most in states with abortion rights",
+      "source": "Stateline (https://stateline.org/2026/12/08/27-independent-clinics-shuttered-in-2026-most-in-states-with-abortion-rights/)",
+      "date": "2026-12-08",
+      "claim_summary": "Abortion Care Network reports at least 27 independent abortion clinics closed in 2026 (total 127 since Dobbs), with 20 in states that protect abortion access, while independent clinics perform a majority of later abortions.",
+      "mission_relevance": "Documents practical constraints on abortion provision even where legal, relevant to claims about access, funding, and the ethics of later-term procedures.",
+      "limits": "Data from industry association (July\u2013September collection); does not prove causation for each closure or net national abortion volume; new clinics also opened.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "Israeli Airstrike Kills Two in Gaza as Heavy Rains Soak Tent Encampments",
+      "source": "Reuters via U.S. News (https://www.usnews.com/news/world/articles/2026-12-09/israeli-airstrike-kills-two-in-gaza-as-heavy-rains-soak-tent-encampments)",
+      "date": "2026-12-09",
+      "claim_summary": "Medics report an Israeli drone strike killed an 8-year-old girl and a 35-year-old man in a Jabalia tent encampment; Israel said it was unaware of the incident and denies deliberate civilian targeting amid ongoing post-ceasefire operations and flooding deaths.",
+      "mission_relevance": "Ongoing war claims involving civilian casualties (including children) and humanitarian conditions more than a year after a 2025 ceasefire, testing factual accuracy of both sides\u2019 narratives against just-war and truth standards.",
+      "limits": "Israeli military denies awareness; casualty figures from Gaza health authorities; does not establish intent or full context of the strike; weather deaths also reported separately.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Netanyahu turns to the streets as his grip on power fades",
+      "source": "Al Jazeera (https://www.aljazeera.com/news/2026/12/9/netanyahu-turns-to-the-streets-as-his-grip-on-power-fades)",
+      "date": "2026-12-09",
+      "claim_summary": "Caretaker PM Netanyahu called right-wing supporters to protest outside the Knesset against the incoming Eisenkot-led government, which may rely on Arab-majority parties, while the Knesset began reversing judicial-overhaul measures.",
+      "mission_relevance": "Political claims framing Arab Israeli parties as existential threats and calls for street action amid unresolved Gaza war accountability, relevant to truth, rhetoric, and stability claims from Muslim-majority and left-leaning outlets.",
+      "limits": "Al Jazeera framing; quotes and vote numbers attributed to Israeli media; does not establish violence or outcome of the protest; ICC warrant and corruption trial context noted but not adjudicated here.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "After losing governor\u2019s race, Lisa Demuth keeps her options open",
+      "source": "Minnesota Star Tribune (https://www.startribune.com/whats-next-lisa-demuth-mn-governor-candidate/601930668)",
+      "date": "2026-12-09",
+      "claim_summary": "Outgoing Republican House Speaker Lisa Demuth said in an interview that a larger break with Trump would not have changed her 13-point loss to Amy Klobuchar and is keeping future options open, including possible training of conservative candidates.",
+      "mission_relevance": "Minnesota political transition after 2026 DFL gains; relevant to local claims about election outcomes, party direction, and cultural/political alignment.",
+      "limits": "Single-candidate interview; does not establish broader voter motivations or fraud claims; Klobuchar transition details reported separately.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "Nick Shirley video: \u201cI Exposed Billions In Fraud... Now Trump Is Paying Me\u201d",
+      "source": "Nick Shirley (YouTube, independent journalist; https://www.youtube.com/@nickshirley)",
+      "date": "2026-12-08/09",
+      "claim_summary": "Independent reporter Nick Shirley released a video claiming prior fraud investigations (including Minnesota day-care claims) led to federal actions and personal recognition or payment from the Trump administration.",
+      "mission_relevance": "Named independent social-media journalism that has driven public claims on Minnesota program fraud; prior work has been partially contested by state inspectors and major outlets while also prompting federal freezes and some charges.",
+      "limits": "Video content not fully transcribed here; prior Minnesota daycare claims remain contested or partially unsubstantiated by official checks; exact \u201cpayment\u201d details not independently verified in this scan.",
+      "suggested_action": "candidate"
+    }
+  ]
+}
