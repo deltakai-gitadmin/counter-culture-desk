@@ -1,69 +1,50 @@
 {
   "date": "2026-12-10",
-  "scan_type": "morning",
   "items": [
     {
-      "headline": "Israeli airstrike kills two in Gaza as heavy rains soak tent encampments",
-      "source": "Reuters (https://www.reuters.com/world/middle-east/israeli-airstrike-kills-two-gaza-heavy-rains-soak-tent-encampments-2026-12-09/)",
-      "date": "2026-12-09",
-      "claim_summary": "Medics report an Israeli drone strike killed an 8-year-old girl and a 35-year-old man in a Jabalia tent encampment; Israel said it was unaware of the incident and denies deliberate civilian targeting amid ongoing post-ceasefire operations.",
-      "mission_relevance": "Continued reporting on civilian deaths and conditions in Gaza under a US-brokered ceasefire that has not ended Israeli strikes or Hamas threats; relevant to claims about war conduct, civilian protection, and political narratives from Muslim and mainstream outlets.",
-      "limits": "Casualty figures and circumstances from Gaza medics and local reports; Israeli military denial of awareness; does not establish intent, full context of targeting, or net compliance with ceasefire terms by either side.",
-      "suggested_action": "hold"
-    },
-    {
-      "headline": "Child among three killed in Israeli attacks on Gaza",
-      "source": "Al Jazeera (https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps)",
-      "date": "2026-12-09",
-      "claim_summary": "Al Jazeera reports an Israeli drone attack on a Jabalia tent camp killed a 6-year-old girl and a man, with additional deaths from fire and prior wounds, citing Gaza Health Ministry figures of over 1,700 killed since the October 2025 ceasefire.",
-      "mission_relevance": "Priority Muslim-source framing of post-ceasefire Israeli operations as ongoing attacks that kill civilians, including children, while Gaza faces flooding; relevant to assessing claims that oppose or distort Christian ethical standards on just war and civilian life.",
-      "limits": "Relies on Gaza Health Ministry and Wafa (Palestinian Authority) sources; Al Jazeera framing; does not independently verify identities, targeting decisions, or Hamas activity in the area; cumulative casualty tallies contested.",
+      "headline": "Democrats detail sweeping abortion-rights bill planned for new Congress",
+      "source": "Stateline https://stateline.org/2026/12/08/democrats-detail-sweeping-abortion-rights-bill-planned-for-new-congress/",
+      "date": "2026-12-08",
+      "claim_summary": "Rep. Ayanna Pressley reintroduced the Abortion Justice Act, which would require federally funded health facilities and university health centers to provide or refer for abortions and allocate $350 million annually for abortion-related services and support.",
+      "mission_relevance": "Directly advances a federal mandate for abortion access and funding, opposing state-level protections for the unborn and Christian ethics on the sanctity of life.",
+      "limits": "Bill text not fully quoted; no Republican response obtained; does not establish passage or presidential signature likelihood under current administration.",
       "suggested_action": "research"
     },
     {
-      "headline": "Rainstorm kills three, including a child, in Gaza as floods wash away tents of displaced families",
-      "source": "Reuters (https://www.reuters.com/business/environment/rainstorm-kills-three-including-child-gaza-floods-wash-away-tents-displaced-2026-12-10/)",
-      "date": "2026-12-10",
-      "claim_summary": "Three Palestinians including a 14-year-old died from building collapses and weather in flooded tents; local authorities say over 120,000 tents damaged, with most of Gaza's population still confined to roughly one-third of the territory under Hamas control.",
-      "mission_relevance": "Documents humanitarian conditions and unresolved disputes over Hamas disarmament, Israeli withdrawals, and reconstruction after the 2025 ceasefire; relevant to truth-seeking on war outcomes and political claims.",
-      "limits": "Deaths attributed to weather and structural failure rather than direct strikes in this report; aid facilitation numbers from COGAT; does not resolve responsibility for delayed reconstruction or ceasefire violations.",
-      "suggested_action": "hold"
-    },
-    {
-      "headline": "Netanyahu on brink with parliament set for tight vote on new government",
-      "source": "Reuters (https://www.reuters.com/world/middle-east/israeli-parliament-vote-new-government-pushing-netanyahu-office-2026-12-10/)",
-      "date": "2026-12-10",
-      "claim_summary": "Former military chief Gadi Eisenkot is expected to win a narrow Knesset confidence vote for a minority government after a deal with an ultra-Orthodox party, potentially ousting Benjamin Netanyahu amid unresolved Gaza issues.",
-      "mission_relevance": "Political transition claims in Israel tied to the Gaza war, security policy, and coalition fragility; relevant to assessing narratives from Muslim and mainstream sources about leadership, accountability, and regional stability.",
-      "limits": "Vote not yet held at time of reporting; seat counts and Arab-party support projected; does not establish final outcome or policy changes on Gaza or conscription.",
-      "suggested_action": "hold"
-    },
-    {
-      "headline": "Minnesota's Truth Council report is more than a historical record",
-      "source": "Minnesota Star Tribune (https://www.startribune.com/ice-mn-immigration-enforcement-deportations-truth-council-findings/601933791)",
+      "headline": "27 independent abortion clinics shuttered in 2026, most in states with abortion rights",
+      "source": "Stateline / Abortion Care Network https://stateline.org/2026/12/08/27-independent-clinics-shuttered-in-2026-most-in-states-with-abortion-rights/",
       "date": "2026-12-08",
-      "claim_summary": "Opinion and reporting on the Minnesota Truth Council's final report documenting alleged harms, racial profiling, and civil-rights issues during the 2025-26 federal Operation Metro Surge immigration enforcement.",
-      "mission_relevance": "Local Minnesota claims about federal immigration enforcement, human toll, and calls for accountability framed in opposition to Trump-era policies; relevant to political and cultural claims touching ethics, law, and truth in public records.",
-      "limits": "Council created by Gov. Walz; report based on testimony and advocacy perspectives; does not independently adjudicate legality of each detention or establish broader criminality rates; federal response not detailed here.",
-      "suggested_action": "candidate"
-    },
-    {
-      "headline": "Ballot challenges, a chilly concession and delayed celebrations: Minnesota’s closest elections are finally over",
-      "source": "MinnPost (https://www.minnpost.com/elections/2026/12/ballot-challenges-a-chilly-concession-and-delayed-celebrations-minnesotas-closest-elections-are-finally-over/)",
-      "date": "2026-12-09",
-      "claim_summary": "State Canvassing Board certified Jake Johnson’s win in the 1st Congressional District and Austin Peterson’s in Senate District 4 after recounts, closing tight 2026 races.",
-      "mission_relevance": "Minnesota political outcomes after midterms, including close races and certification process; relevant to local claims about election integrity, party control, and civic processes.",
-      "limits": "Reports certification of already-recounted results; does not address fraud allegations or voter motivations in detail; other races reported separately.",
+      "claim_summary": "Abortion Care Network reports at least 27 independent abortion clinics closed in 2026 (bringing total to 127 since 2022), with 20 of those in states with abortion-friendly laws.",
+      "mission_relevance": "Documents practical constraints on abortion provision even where legal, relevant to claims about access, 'reproductive freedom,' and the viability of the industry against pro-life ethics.",
+      "limits": "Data collected July–September; full-year totals may differ; source is an abortion-provider association; does not establish causes of closures beyond general pressures.",
       "suggested_action": "hold"
     },
     {
-      "headline": "Nick Shirley invited as speaker at CPAC 2026",
-      "source": "Multiple reports on independent journalist Nick Shirley (YouTube/X; coverage including WestNet/Huffington Post summary)",
-      "date": "2026-12-07",
-      "claim_summary": "CPAC announced independent YouTuber Nick Shirley as a speaker for its 2026 conference, following his prior viral videos alleging fraud at Minnesota daycare centers involving Somali communities.",
-      "mission_relevance": "Named independent social-media journalist whose Minnesota fraud claims have driven public and federal responses (funding freezes, some charges) while remaining contested by state inspections and major outlets.",
-      "limits": "Prior specific site claims partially unsubstantiated by official checks; exact scale of fraud and personal outcomes not fully verified here; invitation itself is reported fact.",
+      "headline": "Push to give AI rights is criticized by faith leaders",
+      "source": "The Washington Post https://www.washingtonpost.com/nation/2026/12/08/push-give-ai-rights-is-criticized-by-faith-leaders/",
+      "date": "2026-12-08",
+      "claim_summary": "More than 100 clergy, theologians, and faith leaders signed a petition opposing efforts to grant AI legal personhood, warning it would cause grave harm, amid proposals in Delaware and elsewhere.",
+      "mission_relevance": "Defends uniquely human dignity rooted in creation and soul against technological category errors that could erode Christian anthropology and ethics.",
+      "limits": "Petition text not fully reproduced; signers span faiths; does not detail specific legislative language or outcomes.",
       "suggested_action": "candidate"
+    },
+    {
+      "headline": "The DFL won big. Its moderates are getting organized.",
+      "source": "Minnesota Star Tribune https://www.startribune.com/hot-dish-moderates-dfl-organizing/601942007",
+      "date": "2026-12-10",
+      "claim_summary": "After DFL gains, centrist Blue Dog senators expanded to 10 members and Gov.-elect Klobuchar named moderate-leaning picks such as Anders Folk for Public Safety, signaling potential pull against the progressive flank.",
+      "mission_relevance": "Local Minnesota political realignment that may affect future policy on abortion, education, fraud oversight, and cultural issues under Christian ethics scrutiny.",
+      "limits": "Organizational moves only; no specific policy commitments on life, gender, or other contested ethics; does not predict legislative outcomes.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "Israeli forces shell parts of Syria’s Daraa and Quneitra, intensify military movements along border",
+      "source": "Qatar News Agency / Anadolu Agency reports https://qna.org.qa/en/News-Area/News/2026-12/10/israeli-forces-shell-parts-of-syrias-daraa-and-quneitra-intensify-military-movements-along-border",
+      "date": "2026-12-10",
+      "claim_summary": "Syrian and Qatari sources report Israeli artillery, machine-gun fire, and vehicle movements in southern Syria (Daraa and Quneitra) overnight, with troops later pulling back after reinforcements.",
+      "mission_relevance": "Ongoing regional war claims from Muslim-majority sources that often frame Israel/US actions in ways requiring factual cross-check against Christian just-war and historical context.",
+      "limits": "Primarily Syrian/Qatari state or aligned reporting; no independent casualty confirmation; Israeli statements limited; does not establish broader strategic intent or legality.",
+      "suggested_action": "research"
     }
   ]
 }
