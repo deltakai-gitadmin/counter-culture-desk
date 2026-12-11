@@ -1,0 +1,67 @@
+{
+  "items": [
+    {
+      "headline": "Democrats detail sweeping abortion-rights bill planned for new Congress",
+      "source": "Missouri Independent / multiple reports (Christian Post, Pressley office)",
+      "date": "2026-12-08 to 2026-12-11",
+      "claim_summary": "Rep. Ayanna Pressley reintroduced the Abortion Justice Act, authorizing $350 million annually in federal grants for abortion access, requiring federally funded entities to provide or refer for abortions, mandating insurance coverage, and limiting certain religious liberty protections.",
+      "mission_relevance": "Direct expansion of taxpayer-funded abortion access and mandates that conflict with Christian teaching on the sanctity of unborn life and conscience rights of medical providers.",
+      "limits": "Bill text not fully verified in primary form here; claims drawn from Pressley statements, Christian Post, ACLJ, and Missouri Independent reporting. Does not establish that the bill will pass or its full legal effects.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "27 independent abortion clinics shuttered in 2026, most in states with abortion rights",
+      "source": "Stateline (Abortion Care Network Communities Need Clinics report)",
+      "date": "2026-12-08",
+      "claim_summary": "Abortion Care Network reports at least 27 independent abortion clinics closed in 2026 (20 in states with abortion-friendly laws), bringing total closures to 127 since the 2022 Dobbs decision, while 11 new clinics opened.",
+      "mission_relevance": "Documents practical constraints on abortion provision even where legal, relevant to claims about access, 'reproductive rights,' and the post-Roe landscape versus Christian ethics on life.",
+      "limits": "Data collected July–September 2026 by advocacy network; full-year totals may differ. Does not establish causes beyond general financial, legal, and security pressures cited by providers.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "Gadi Eisenkot becomes Israel’s prime minister, ousting Benjamin Netanyahu",
+      "source": "AFP, Jerusalem Post, Christian Post, Washington Examiner, National Review",
+      "date": "2026-12-10 to 2026-12-11",
+      "claim_summary": "The Knesset approved Gadi Eisenkot’s minority government 58-50, making the former military chief prime minister; he pledged a 'new chapter' of healing while Netanyahu called for protests and labeled the government dangerous and dependent on Arab parties.",
+      "mission_relevance": "Leadership change in a nation central to ongoing wars involving Gaza, Iran, and regional conflicts; relevant to biblical and historical claims about Israel, war, and political alliances.",
+      "limits": "Coalition is fragile (minority government); does not establish changes in military policy toward Gaza, Iran, or West Bank. Palestinian and Iranian reactions frame it as continuity of 'occupation.'",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
+      "source": "Al Jazeera",
+      "date": "2026-12-11",
+      "claim_summary": "Al Jazeera reports Israeli forces killed at least three people in Gaza and the West Bank in the first hours of the Eisenkot government, with Palestinian officials and commentators stating the change of leadership will not end the occupation or violence.",
+      "mission_relevance": "Muslim-source framing of the Israel-Palestine war as continuous aggression, relevant to countering claims that omit Hamas actions, October 7, or Israeli security context in discussions of war and justice.",
+      "limits": "Casualty figures and incident details from Palestinian Ministry of Health and Al Jazeera correspondents; no independent verification or Israeli response included in the report. Contested wartime reporting.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "CMS extends timeline for rule prohibiting sex-rejecting procedures on minors in hospitals",
+      "source": "Federal Register, Inside Health Policy, STAT",
+      "date": "2026-12-10",
+      "claim_summary": "CMS extended the timeline for finalizing a proposed rule that would prohibit hospitals receiving Medicare and Medicaid funding from performing sex-rejecting procedures (puberty blockers, cross-sex hormones, surgeries) on children under 18 until December 31, 2027.",
+      "mission_relevance": "Federal policy on medical interventions for gender-distressed minors, touching scientific evidence, child protection, and Christian anthropology of sex as created and binary.",
+      "limits": "Extension notice only; does not establish the final rule’s content or that procedures will continue or stop. Prior related Medicaid funding restrictions exist but are distinct.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "Independent journalist Nick Shirley receives Courage Award for Minnesota daycare fraud investigation",
+      "source": "Fox News",
+      "date": "2026-12-10 to 2026-12-11",
+      "claim_summary": "Nick Shirley accepted the Courage Award at the Fox Nation Patriot Awards for his reporting that uncovered alleged large-scale fraud at federally funded Minnesota daycare centers, which drew attention from Trump, Vance, and Musk.",
+      "mission_relevance": "Independent journalism exposing misuse of taxpayer funds in Minnesota, relevant to honesty in public claims, welfare integrity, and local civic issues that can be framed against Christian ethics of stewardship and truth.",
+      "limits": "Award and speech coverage; does not establish the full scale of fraud, criminal convictions, or final government findings. Allegations remain under investigation.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "Reports of poor conditions at Minnesota ICE detention facility in Appleton",
+      "source": "Minnesota Star Tribune",
+      "date": "2026-12-11",
+      "claim_summary": "Sen. Tina Smith and others described brown water, dust-filled air, near-24-hour cell confinement, and limited attorney access at the reopened CoreCivic ICE facility in Appleton, Minnesota.",
+      "mission_relevance": "Local Minnesota reporting on immigration detention conditions, relevant to justice, human dignity, and political claims about immigration enforcement versus Christian ethics of mercy and order.",
+      "limits": "Based on senator’s description and advocate statements; does not include facility’s response or independent inspection findings. Contested conditions in detention settings.",
+      "suggested_action": "hold"
+    }
+  ]
+}
