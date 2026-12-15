@@ -1,0 +1,67 @@
+{
+  "items": [
+    {
+      "headline": "U.S. Senators debate abortion ruling's impact on black patients",
+      "source": "Real Deal Press / Senate Judiciary hearing reports https://therealdealpress.com/2.0/index.php/health/1626-u-s-senators-argue-over-effects-of-abortion-ruling-on-black-patients",
+      "date": "2026-12-15",
+      "claim_summary": "Witnesses including a UC Berkeley law professor claimed black patients will feel the impact of Dobbs more than any other group due to higher pregnancy-related mortality rates attributed to structural racism.",
+      "mission_relevance": "Pro-abortion framing treats higher maternal mortality among black women as an argument against abortion restrictions, linking race, 'structural racism,' and opposition to Dobbs without addressing fetal personhood or alternative causes.",
+      "limits": "Source reports hearing testimony; does not establish that abortion bans cause the disparity or that expanded abortion access reduces it. Contested causal claims and anonymous or unexamined data on mortality factors.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Abortion rights advocates see opportunities after Democratic midterm gains in restrictive states",
+      "source": "New York Times / Boston Globe / Bloomberg Law https://www.nytimes.com/ (video coverage) https://www.bostonglobe.com/2026/12/12/nation/abortion-rights-supporters-see-fresh-opportunities-after-midterms/",
+      "date": "2026-12-14",
+      "claim_summary": "Democrats flipped governorships and legislative control in states with abortion bans or early-week limits (including Texas, Georgia, Iowa), with new leaders pledging to ease restrictions, de-prioritize prosecutions, or codify access.",
+      "mission_relevance": "Political claims advancing expanded abortion access as a post-election priority, opposing Christian ethics on the sanctity of unborn life and state authority after Dobbs.",
+      "limits": "Reports campaign promises and legislative majorities; does not establish that changes have been enacted or will succeed. Outcomes depend on future sessions and courts.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "Independent abortion clinics continue closing, including in states with permissive laws",
+      "source": "Christian Post citing Abortion Care Network report https://www.christianpost.com/news/abortion-clinics-keep-closing-even-in-pro-abortion-states-report.html",
+      "date": "2026-12-10",
+      "claim_summary": "A pro-choice provider network reported 27 independent clinics closed in the past year (most in 'friendly' states), with 127 closed since Dobbs, citing bans, restrictions, and financial pressures.",
+      "mission_relevance": "Documents practical contraction of the abortion industry even where laws favor access, relevant to assessing the durability of pro-abortion infrastructure against ethical opposition.",
+      "limits": "Relies on the network's own count and self-reported reasons; does not independently verify each closure or isolate causes from broader healthcare trends.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "Amnesty and Palestinian sources claim Israeli operations target women, girls, and 'destroy life' in Gaza",
+      "source": "Al Jazeera / Amnesty International https://www.aljazeera.com/news/2026/11/27/israeli-attacks-on-women-and-girls-meant-to-destroy-life-in-gaza-amnesty",
+      "date": "2026-11-27",
+      "claim_summary": "Amnesty asserted Israeli forces killed about 30 women and girls daily since October 2023, destroyed fertility clinics, and intended to prevent births, constituting genocide under the UN Convention.",
+      "mission_relevance": "Key anti-Israel and anti-Christian-ethics framing from Muslim and progressive sources that equates defensive military action after Hamas's Oct. 7 massacre with intentional destruction of life, ignoring Hamas tactics and Israeli targeting claims.",
+      "limits": "Amnesty's prior genocide finding is contested; relies on Gaza Health Ministry (Hamas-affiliated) figures; does not establish intent to destroy a group or account for combatant embedding and human shields. Figures and attribution remain disputed.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "New Israeli government under Eisenkot launches Oct. 7 inquiry amid continued Gaza strikes; Palestinian reports of civilian deaths including pregnant woman",
+      "source": "CNN / Washington Post / Al Jazeera / Anadolu Agency https://www.cnn.com/2026/12/14/middleeast/eisenkot-establishes-commission-october-7-intl https://www.washingtonpost.com/world/2026/12/12/israel-gaza-newborn-baby-strike-palestinians-eisenkot/",
+      "date": "2026-12-14",
+      "claim_summary": "Prime Minister Gadi Eisenkot established a state inquiry into pre-Oct. 7 failures while IDF strikes continued, killing reported militants; Gaza sources claimed civilian casualties including a pregnant woman whose baby was delivered critically injured.",
+      "mission_relevance": "War reporting that tests claims of 'genocide' or indiscriminate targeting versus counter-terrorism after Hamas's attack; Muslim outlets emphasize ceasefire violations and civilian toll while Western sources note inquiry and targeting statements.",
+      "limits": "Casualty figures from Gaza medical sources are not independently verified in real time; IDF states targets were terror operatives. Inquiry scope and outcomes are not yet known. Individual strike details remain contested.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Trump official Russ Vought warns of major actions on Minnesota fraud; ongoing probes including Omar home search",
+      "source": "Star Tribune / MPR / Newsweek https://www.startribune.com/russ-vought-says-major-actions-involving-minnesota-on-table/601944893 https://www.mprnews.org/fraud-in-minnesota",
+      "date": "2026-12-14",
+      "claim_summary": "OMB Director Russ Vought said Minnesota is 'grossly mismanaged' with rampant fraud and that major federal actions will be announced; Justice Department has issued over 1,000 subpoenas and executed dozens of warrants, with continued scrutiny of Rep. Ilhan Omar's immigration paperwork.",
+      "mission_relevance": "Local Minnesota political and cultural claims involving alleged large-scale fraud in social programs, potential abuse of public funds, and questions of integrity in immigrant communities and progressive leadership—relevant to truth-seeking against dishonest political narratives.",
+      "limits": "No final charges or full public evidence package released for all probes; Omar has not been charged. Some earlier independent claims (e.g., Nick Shirley daycare video) faced official pushback on specific sites, though related prosecutions have occurred.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "2026 ballot measures largely protected or expanded abortion rights in three states",
+      "source": "Ballotpedia https://ballotpedia.org/Results_for_ballot_measures_related_to_abortion_policy,_2026",
+      "date": "2026-12-14",
+      "claim_summary": "Voters approved constitutional rights to abortion in Nevada and Virginia, defeated a Missouri measure that would have repealed a prior right and added restrictions, and rejected an Idaho statutory right proposal.",
+      "mission_relevance": "Direct democratic outcomes expanding legal abortion access, opposing Christian ethical claims on the unborn and state protections for life after the end of Roe.",
+      "limits": "Reports verified election results; does not address turnout, campaign funding, or long-term legal challenges. Does not establish moral or medical validity of the policies.",
+      "suggested_action": "hold"
+    }
+  ]
+}
