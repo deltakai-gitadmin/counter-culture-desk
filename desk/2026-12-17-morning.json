@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "headline": "Abortion providers reject Women's Health Protection Act over viability limits",
+      "source": "The Hill / The Intercept https://thehill.com/policy/healthcare/6285319-abortion-rights-groups-split-democrats/ https://theintercept.com/2026/12/16/abortion-democrats-roe-wade-womens-health/",
+      "date": "2026-12-16",
+      "claim_summary": "National Abortion Federation president Brittany Fonteno announced opposition to the Women's Health Protection Act because it retains fetal viability limits (roughly 22-25 weeks), calling them arbitrary and prioritizing fetal rights, while endorsing Ayanna Pressley's unrestricted Abortion Justice Act.",
+      "mission_relevance": "Direct rejection of even Roe-era viability boundaries by providers, advancing unlimited abortion including late-term as medical and political necessity, opposing Christian ethics on the sanctity of unborn life.",
+      "limits": "Statement from one provider association; does not establish scientific consensus that viability is arbitrary or that unrestricted late-term abortion is medically required. Legislative prospects remain limited by Senate filibuster.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "Minnesota DFL lawmaker Leigh Finke prioritizes Equal Rights Amendment including abortion and gender identity",
+      "source": "Star Tribune https://www.startribune.com/mn-transgender-lgbtq-rights-equality-progressivism/601939334",
+      "date": "2026-12-10",
+      "claim_summary": "DFL Rep. Leigh Finke, Minnesota's first transgender legislator, plans to push an ERA in the 2027 session that would enshrine protections for race, disability, sex including pregnancy outcomes and gender identity/expression, aiming for a 2028 ballot.",
+      "mission_relevance": "Local Minnesota push to constitutionally lock in abortion-to-viability-or-beyond and gender identity over biological sex, framing opposition to federal limits as necessary equality, against Christian ethics on life, sex, and family.",
+      "limits": "Language not finalized; previous versions stalled over wording. Does not establish that the amendment would pass the legislature or voters. Pregnancy outcome language is intended to cover abortion decisions.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Al Jazeera frames continued Gaza strikes under Eisenkot as ongoing genocide and whitewashing",
+      "source": "Al Jazeera https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill",
+      "date": "2026-12-16",
+      "claim_summary": "Al Jazeera opinion and reporting describe the new Eisenkot government as continuing 'genocide' in Gaza with autopilot strikes killing civilians including a pregnant woman, expanding kill zones, and whitewashing Israeli crimes while EU engagement resumes.",
+      "mission_relevance": "Priority Muslim outlet advances contested genocide framing of Israel's response to Hamas after October 7 and under the new government, distorting war facts and opposing historical/biblical distinctions on defensive action and peoplehood.",
+      "limits": "Opinion and reporting relying on Gaza Health Ministry (Hamas-affiliated) casualty figures; does not establish legal genocide, intent, or account for Hamas embedding, human shields, ceasefire violations, or Israeli targeting of operatives. Contested by Israeli sources.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "IDF confirms killing Hamas naval commander and son of senior official in Gaza strikes",
+      "source": "Times of Israel https://www.timesofisrael.com/idf-confirms-killing-hamas-naval-commander-son-of-senior-official-in-gaza-strikes/",
+      "date": "2026-12-17",
+      "claim_summary": "Israeli military confirmed killing a Hamas naval platoon commander and the son of a senior Hamas political bureau official in separate strikes, stating both were planning attacks in systematic violation of the ceasefire.",
+      "mission_relevance": "Primary Israeli reporting on targeted operations against Hamas operatives amid ongoing conflict, relevant to assessing war claims of indiscriminate killing versus defensive response against an Islamist group opposing Christian and Jewish ethics.",
+      "limits": "Israeli military statement; does not independently verify the specific threats or absence of civilian casualties in those strikes. Broader casualty counts remain contested.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "California judge rules anti-abortion groups' abortion pill reversal claims false and misleading",
+      "source": "Associated Press https://www.wsls.com/news/politics/2026/12/16/california-judge-rules-anti-abortion-centers-claims-that-abortion-pill-can-be-reversed-are-false/",
+      "date": "2026-12-16",
+      "claim_summary": "Alameda County Superior Court Judge Patrick R. McKinney II ruled that Heartbeat International and RealOptions made false and misleading commercial speech by claiming progesterone can reverse medication abortion, imposing over $1 million in penalties.",
+      "mission_relevance": "State court finding against pro-life claims of abortion pill reversal, framed as protecting women from misinformation, touching science and culture disputes over life-saving options that align with Christian ethics on the unborn.",
+      "limits": "Ruling in one California case treating the speech as commercial; groups plan to appeal. Does not establish nationwide scientific consensus; medical organizations disagree on evidence strength for the protocol.",
+      "suggested_action": "research"
+    }
+  ]
+}
