@@ -1,0 +1,67 @@
+{
+  "items": [
+    {
+      "headline": "Ohio Supreme Court upholds ban on gender-transition drugs for minors",
+      "source": "Reuters - https://www.reuters.com/legal/government/ohio-supreme-court-upholds-ban-gender-transition-drugs-minors-2026-12-19/",
+      "date": "2026-12-19",
+      "claim_summary": "The Ohio Supreme Court ruled that House Bill 68 (SAFE Act) barring physicians from prescribing cross-sex hormones or puberty blockers to minors for gender transitions is constitutional under the state constitution.",
+      "mission_relevance": "Directly engages contested claims about medical interventions on minors that conflict with Christian teaching on the created order of male and female, parental authority, and the protection of children from experimental procedures.",
+      "limits": "The ruling addresses only Ohio constitutional claims; it does not establish medical consensus, long-term outcomes, or federal law. ACLU framing of the care as 'vitally important' is advocacy, not settled fact.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+      "source": "Al Jazeera - https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+      "date": "2026-12-19",
+      "claim_summary": "Al Jazeera reports an Israeli air attack killed a mother and her 14-year-old daughter in Maghazi camp, citing medical sources and Wafa, while framing ongoing strikes as violations of a ceasefire and part of a 'genocidal war' with a death toll near 75,000.",
+      "mission_relevance": "Muslim-source framing of the Israel-Hamas conflict as continuous genocide and ceasefire violation; relevant to just-war ethics, civilian protection, and historical claims about the origins and conduct of the war.",
+      "limits": "Relies on Gaza Health Ministry/Wafa figures and Palestinian medical sources; does not independently verify target or military necessity. 'Genocide' and overall toll claims are contested and not established by this report.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Aid groups say Gaza aid curbs persist under new Israeli government",
+      "source": "Reuters - https://www.reuters.com/world/middle-east/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government-2026-12-18/",
+      "date": "2026-12-18",
+      "claim_summary": "UN and other aid officials told Reuters that restrictions on aid into Gaza have not eased under the new Eisenkot government, with shortages of medicines, food, and dual-use items continuing despite hopes for policy change.",
+      "mission_relevance": "Addresses humanitarian conditions in the Israel-Hamas war, dual-use restrictions intended to prevent aid diversion to militants, and claims about famine or deliberate starvation that require fact-checking against Christian ethics of just war and mercy.",
+      "limits": "Based on statements from six aid groups; does not establish Israeli intent or quantify diversion by Hamas. Earlier famine determinations by monitors remain contested.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Leading Abortion Group Rejects Democrats’ Plan to Restore Roe “Status Quo”",
+      "source": "The Intercept - https://theintercept.com/2026/12/16/abortion-democrats-roe-wade-womens-health/",
+      "date": "2026-12-16",
+      "claim_summary": "A group of abortion providers rejected the Women's Health Protection Act as insufficient, arguing Roe was 'the floor and not the ceiling' and calling for elimination of viability and gestational limits.",
+      "mission_relevance": "Shows progressive abortion advocates moving beyond Roe toward unrestricted abortion, directly opposing Christian ethics on the sanctity of unborn life and the moral status of the fetus.",
+      "limits": "Represents one advocacy group's position; does not establish Democratic Party consensus or legislative outcome. Viability claims are medical and philosophical, not settled by the article.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "US Christian legal groups, backed by Trump allies, wage culture wars in Europe",
+      "source": "Reuters - https://www.reuters.com/investigations/us-christian-legal-groups-backed-by-trump-allies-wage-culture-wars-europe-2026-12-15/",
+      "date": "2026-12-15",
+      "claim_summary": "Reuters investigation finds ADF International and ECLJ involved in at least 146 cases across 32 European countries challenging abortion access, LGBTQ+ rights, and religious-speech restrictions, with significant US funding.",
+      "mission_relevance": "Documents organized legal defense of Christian positions on abortion, parental rights, and free speech against progressive European norms; relevant to defending biblical ethics internationally.",
+      "limits": "Framing as 'culture wars' and 'religious lawfare' is interpretive. Outcomes (45% favorable) and funding figures are reported; individual case merits and European free-speech standards are not fully adjudicated here.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "Minnesota’s trailblazing trans lawmaker has her sights set on an ERA in 2027",
+      "source": "Star Tribune - https://www.startribune.com/mn-transgender-lgbtq-rights-equality-progressivism/601939334",
+      "date": "2026-12-10",
+      "claim_summary": "DFL Rep. Leigh Finke, Minnesota’s first transgender legislator, plans to push for a state Equal Rights Amendment ballot measure, framing it as necessary against perceived threats to LGBTQ rights.",
+      "mission_relevance": "Local Minnesota progressive effort to enshrine expansive gender and equality language that can conflict with religious liberty, sex-based distinctions, and parental rights under Christian ethics.",
+      "limits": "Opinion-style profile; does not establish that the ERA will pass or its exact text. Pronoun and identity claims are contested social constructions, not biological facts.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Netanyahu or Eisenkot, Gaza is drowning in the world’s apathy",
+      "source": "Middle East Eye - https://www.middleeasteye.net/opinion/netanyahu-eisenkot-gaza-drowning-world-apathy",
+      "date": "2026-12-10",
+      "claim_summary": "Opinion piece argues the new Eisenkot government offers only cosmetic change, that the 'genocide' continues, and that Western feminists and Democrats are silent on Gazan women's suffering.",
+      "mission_relevance": "Muslim-source critique of selective progressive concern, highlighting alleged hypocrisy on women's rights and war ethics in the Israel-Hamas conflict.",
+      "limits": "Opinion; relies on contested genocide and casualty claims from Gaza authorities. Does not establish Western silence as fact or quantify aid diversion.",
+      "suggested_action": "hold"
+    }
+  ]
+}
