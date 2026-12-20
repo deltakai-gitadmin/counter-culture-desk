@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "headline": "Israeli attacks kill Palestinians in Gaza despite ceasefire, sources claim under new PM Eisenkot",
+      "source": "Al Jazeera / Anadolu Agency - https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats and https://www.anews.com.tr/world/2026/12/20/3-palestinians-killed-1-injured-in-israeli-attacks-on-gaza",
+      "date": "2026-12-20",
+      "claim_summary": "Palestinian medical sources and Hamas-affiliated outlets report multiple deaths from Israeli strikes in Gaza on Dec 19-20, accusing PM Gadi Eisenkot of 'blatant disregard' for the ceasefire by pledging long-term IDF presence until Hamas is dismantled.",
+      "mission_relevance": "Muslim-source framing of ongoing Israel-Hamas conflict as continuous violation and genocide; requires examination against just-war criteria, civilian distinction, and historical sequence of Oct 7 attacks and hostage issues.",
+      "limits": "Casualty figures and target identification rely on Gaza Health Ministry (Hamas-run) and local hospitals; Israeli military statements on threats and Yellow Line operations not fully detailed here. Overall death toll claims remain contested.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Thousands protest in Tel Aviv against Eisenkot government; violence and Netanyahu role reported",
+      "source": "Al Jazeera - https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government and Washington Post - https://www.washingtonpost.com/world/2026/12/20/israel-government-protest-eisenkot-netanyahu-arabs-violence/7c85135a-fc6e-11f1-80de-af242cb53285_story.html",
+      "date": "2026-12-20",
+      "claim_summary": "Right-wing supporters of former PM Netanyahu blocked highways, set fires, and clashed with police in Tel Aviv, with dozens injured; Netanyahu has called for protests questioning the legitimacy of a government relying on Arab parties.",
+      "mission_relevance": "Political violence and legitimacy claims in Israel touch just governance, rule of law, and ethnic/religious tensions; relevant to Christian ethics of order and peace amid ongoing war claims.",
+      "limits": "Protest size estimates vary (AFP 7-8k); violence attribution and exact injuries are from police and media reports. Netanyahu's statements are public but intent is interpretive.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "National Abortion Federation rejects viability limits, pushes abortion throughout pregnancy",
+      "source": "The Intercept - https://theintercept.com/2026/12/16/abortion-democrats-roe-wade-womens-health/ and National Abortion Federation - https://nationalabortionfederation.org/national-abortion-federation-lays-out-first-ever-policy-agenda-in-line-with-voters-mandate-for-the-incoming-120th-congress/",
+      "date": "2026-12-16",
+      "claim_summary": "NAF president Brittany Fonteno stated the group will not support the Women's Health Protection Act because it retains fetal viability limits, calling them arbitrary and not based in medicine, and instead backs unrestricted access including later abortions.",
+      "mission_relevance": "Progressive abortion advocacy explicitly rejecting any gestational limit and prioritizing 'bodily autonomy' over fetal rights, standing in direct opposition to Christian ethics on the sanctity of unborn human life.",
+      "limits": "Position of one professional association of providers; does not bind Congress or establish medical consensus on viability. Legislative prospects remain open.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "Ohio Supreme Court upholds ban on puberty blockers and hormones for minors",
+      "source": "Reuters - https://www.reuters.com/legal/government/ohio-supreme-court-upholds-ban-gender-transition-drugs-minors-2026-12-19/ and Washington Post - https://www.washingtonpost.com/national/2026/12/19/transgender-affirming-care-ohio-dewine/a257b9d2-fbf3-11f1-bec4-04625276562d_story.html",
+      "date": "2026-12-19",
+      "claim_summary": "In a 6-1 ruling, the Ohio Supreme Court held that House Bill 68 (SAFE Act) prohibiting cross-sex hormones and puberty blockers for gender transitions in minors is constitutional under the state constitution's due process and health care freedom provisions.",
+      "mission_relevance": "Affirms state authority to restrict medical interventions on minors that alter sex characteristics, engaging Christian teaching on the created male-female binary and protection of children from irreversible procedures.",
+      "limits": "Addresses only specific Ohio constitutional claims; does not resolve scientific debates on efficacy, desistance, or European reversals of similar policies. ACLU calls it heartbreaking advocacy.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "Minnesota DFL and trans lawmaker renew push for ERA including abortion and gender identity",
+      "source": "Star Tribune - https://www.startribune.com/mn-transgender-lgbtq-rights-equality-progressivism/601939334 and Minnesota Reformer / SCTIMES - https://www.sctimes.com/story/news/local/minnesota/2026/11/16/minnesota-democrats-revive-push-for-state-equal-rights-amendment-excluding-religion/92756325007/",
+      "date": "2026-12-10",
+      "claim_summary": "Rep. Leigh Finke and DFL allies plan to advance a constitutional Equal Rights Amendment in the 2027 session that would prohibit discrimination based on gender identity, sexual orientation, and pregnancy outcomes (including abortion), aiming for a 2028 ballot.",
+      "mission_relevance": "Local Minnesota effort to constitutionalize protections for abortion access and gender-identity claims, potentially constraining religious liberty and parental rights in education, medicine, and public accommodations.",
+      "limits": "Language is proposed, not yet enacted; prior versions failed to reconcile. Does not establish how courts would apply it to specific cases or religious exemptions. Critics label it a Trojan horse for policy.",
+      "suggested_action": "research"
+    }
+  ]
+}
