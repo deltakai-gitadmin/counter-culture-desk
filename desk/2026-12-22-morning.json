@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "headline": "Ohio Supreme Court upholds ban on hormone therapy and puberty blockers for transgender minors",
+      "source": "The Washington Post - https://www.washingtonpost.com/national/2026/12/19/transgender-affirming-care-ohio-dewine/a257b9d2-fbf3-11f1-bec4-04625276562d_story.html",
+      "date": "2026-12-19",
+      "claim_summary": "Ohio’s Supreme Court upheld House Bill 68, which bars doctors from prescribing hormone therapy or puberty-blocking drugs to patients under 18 for gender transitions and prohibits transition surgeries for minors, overturning a lower-court ruling that found it unconstitutional.",
+      "mission_relevance": "State affirmation of limits on medical interventions that seek to alter sex characteristics in minors engages Christian teaching on the created male-female binary and the protection of children from irreversible procedures.",
+      "limits": "Ruling addresses Ohio constitutional claims only; does not resolve broader scientific or international policy debates on desistance rates or efficacy. Lower-court reasoning is summarized but full opinion text not extracted here.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "Senate declines to vote on Trump EEOC nominee who refused to say it is illegal to fire a woman for becoming pregnant",
+      "source": "The Washington Post - https://www.washingtonpost.com/business/2026/12/20/zandi-civil-rights-nomination-pregnancy/8f6dfddc-fca6-11f1-80de-af242cb53285_story.html and Associated Press via Star Tribune - https://www.startribune.com/senate-declines-to-vote-on-trump-nominee-who-stirred-controversy-over-pregnancy-rights/601950102",
+      "date": "2026-12-20",
+      "claim_summary": "The Senate withdrew the cloture motion on Matthew Zandi’s nomination to the Equal Employment Opportunity Commission after he declined, in oral and written testimony, to affirm that Title VII makes it illegal to fire a covered employee for becoming pregnant, having an abortion, or using birth control.",
+      "mission_relevance": "Centers on pregnancy discrimination protections and reproductive decisions, touching Christian ethics of family, the value of pregnancy, and the boundaries of employer authority versus unborn life and maternal rights.",
+      "limits": "Nominee’s non-answers cited ongoing litigation and a refusal to pre-decide; does not establish his actual legal views or that current Pregnancy Discrimination Act standards are at immediate risk of repeal. Democratic framing emphasizes the refusal as disqualifying.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Al Jazeera reports Israeli drone strike kills three in central Gaza, frames as ceasefire violation under new prime minister",
+      "source": "Al Jazeera - https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza",
+      "date": "2026-12-22",
+      "claim_summary": "Al Jazeera reported that an Israeli drone strike on a vehicle in central Gaza City killed at least three people, including a woman, and stated that Israeli attacks have killed five since dawn despite the ongoing ceasefire, with more than 1,800 Palestinians killed since the October 2025 agreement.",
+      "mission_relevance": "Muslim-source coverage of the Israel-Hamas conflict uses casualty counts and ceasefire-violation language that requires examination against just-war criteria, civilian distinction, and the sequence beginning with the October 7, 2023 attacks; continues pattern of framing under new PM Gadi Eisenkot.",
+      "limits": "Casualty figures and targeting details rely on Gaza civil defence and hospital sources; Israeli military statements on the strikes, Hamas status, or Yellow Line deployments are not included. 'Ceasefire' is placed in quotation marks in the source text.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Outgoing Ohio governor signs Baby Olivia Act and other measures framed by Jezebel as anti-abortion",
+      "source": "Jezebel - https://www.jezebel.com/ohios-outgoing-gov-screws-over-women-in-the-state-with-several-anti-abortion-bills",
+      "date": "2026-12-16",
+      "claim_summary": "Jezebel reported that Gov. Mike DeWine signed House Bill 485 (Baby Olivia Act) requiring schools to show a Live Action fetal-development video beginning with the statement that life begins at fertilization, plus bills imposing a 24-hour waiting period and restricting certain telehealth prescriptions.",
+      "mission_relevance": "Left-leaning outlet criticizes pro-life educational and regulatory measures as stripping freedoms, engaging Christian ethics on the beginning of human life, informed consent, and the role of schools in presenting developmental facts versus advocacy framing.",
+      "limits": "Article is opinion-advocacy with Planned Parenthood and Guttmacher statements; does not independently verify the content or scientific accuracy of the Baby Olivia video or the precise legal effect of the waiting-period bill after the 2023 constitutional amendment.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "Amy Klobuchar appoints Rep. Kelly Morrison, an OB-GYN, to fill her U.S. Senate seat",
+      "source": "Minnesota Star Tribune - https://www.startribune.com/who-is-kelly-morrison-minnesota-senator/601950638 and CNN - https://www.cnn.com/2026/12/21/politics/klobuchar-kelly-morrison-senate-minnesota",
+      "date": "2026-12-21",
+      "claim_summary": "Gov.-elect Amy Klobuchar announced she will appoint U.S. Rep. Kelly Morrison, a former practicing obstetrician-gynecologist and supporter of reproductive rights, to her Senate seat until a November 2027 special election.",
+      "mission_relevance": "Minnesota political appointment of a physician who has advocated abortion access places an explicit reproductive-rights voice in the Senate, relevant to ongoing state and federal debates over unborn life, health-care policy, and Christian ethics.",
+      "limits": "Reporting confirms the appointment and Morrison’s medical background and prior advocacy; does not detail her full voting record or specific future legislative plans on abortion. Special election will determine the permanent holder.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "New York hospital fires doctor after dozens of pregnant patients were prescribed drugs without informed consent",
+      "source": "The Washington Post - https://www.washingtonpost.com/nation/2026/12/21/new-york-doctor-fired-after-patients-allegedly-prescribed-drugs-without-consent/",
+      "date": "2026-12-21",
+      "claim_summary": "St. John’s Episcopal Hospital in Queens fired obstetrician-gynecologist Daniel Martingano after inspectors found dozens of pregnant patients, mostly Black, were prescribed medications including Fioricet, tizanidine, and clobetasol without being informed of risks to themselves or their babies.",
+      "mission_relevance": "Raises ethical questions of informed consent and patient autonomy in the care of pregnant women, engaging Christian ethics of protecting maternal and fetal well-being against non-consensual medical interventions.",
+      "limits": "Allegations based on state inspection findings reported by the hospital and local officials; specific clinical justifications, outcomes, or full investigation conclusions are not established in the available reporting. No criminal charges stated.",
+      "suggested_action": "research"
+    }
+  ]
+}
