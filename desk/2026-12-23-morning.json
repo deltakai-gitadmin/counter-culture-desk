@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-23",
+  "type": "morning",
+  "items": [
+    {
+      "headline": "Klobuchar names Kelly Morrison, pro-choice OB-GYN, to fill U.S. Senate seat",
+      "source": "Star Tribune https://www.startribune.com/who-is-kelly-morrison-minnesota-senator/601950638; CNN https://www.cnn.com/2026/12/21/politics/klobuchar-kelly-morrison-senate-minnesota",
+      "date": "2026-12-21",
+      "claim_summary": "Gov.-elect Amy Klobuchar will appoint U.S. Rep. Kelly Morrison, an OB-GYN who led Minnesota's post-Roe abortion-rights codification and is described as the first pro-choice OB-GYN in Congress, to the Senate seat Klobuchar is vacating.",
+      "mission_relevance": "Direct local political claim on abortion ethics; elevates a physician-legislator whose record centers on expanding abortion access under the framing of reproductive rights and health care.",
+      "limits": "Appointment is interim until November 2027 special election; does not establish future legislative votes or that Morrison's medical practice involved abortions.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "California judge rules anti-abortion centers' abortion-pill-reversal claims false and misleading",
+      "source": "Associated Press via MedPage Today https://www.medpagetoday.com/obgyn/abortion/124329; Politico https://www.politico.com/news/2026/12/14/california-judge-finds-abortion-reversal-claims-false-and-misleading-01210392",
+      "date": "2026-12-14",
+      "claim_summary": "Alameda County Superior Court Judge Patrick McKinney ruled that Heartbeat International and RealOptions made false and misleading commercial-speech claims that progesterone can reverse medication abortion, imposing over $1 million in penalties.",
+      "mission_relevance": "Contests the scientific and free-speech status of a practice offered by pregnancy centers as an alternative to completing an abortion; left-leaning coverage frames it as junk science and fake clinics.",
+      "limits": "Trial-court ruling; appeal expected; does not establish that no pregnancies continue after mifepristone alone, nor the long-term safety of progesterone regimens.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Israeli strikes kill five in Gaza; Trump meets new PM Eisenkot and says no immediate Iran plan",
+      "source": "Reuters https://www.reuters.com/world/middle-east/israeli-strikes-kill-five-people-gaza-health-ministry-says-2026-12-23/; Al Jazeera https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza",
+      "date": "2026-12-23",
+      "claim_summary": "Gaza Health Ministry reports five killed in Israeli strikes including a ministry engineer; Trump after meeting PM Gadi Eisenkot said he would back action if Hamas refuses to disarm and that Israel would return territory to Syria, while stating no immediate plan for new Iran strikes.",
+      "mission_relevance": "Ongoing war claims involving civilian casualties, ceasefire violations, and U.S. policy toward Israel, Hamas, and Iran; Muslim sources emphasize Palestinian deaths and 'genocide' framing.",
+      "limits": "Casualty figures from Gaza Health Ministry (Hamas-run) are not independently verified; Israeli military states strikes targeted militants; does not establish intentional targeting of health workers or overall responsibility for the conflict.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "Hezbollah supporters block Beirut roads and torch Christmas tree over explosives case",
+      "source": "Al Jazeera https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut; Associated Press via Durango Herald",
+      "date": "2026-12-23",
+      "claim_summary": "Hezbollah supporters blocked roads in Beirut and the Bekaa and set a Christmas tree ablaze in Martyrs Square to protest the government's referral of a seized explosives shipment to the highest security court.",
+      "mission_relevance": "Islamist political actor using street power and targeting a Christian symbol amid claims the explosives were for use against Israeli forces in southern Lebanon.",
+      "limits": "Does not establish the full content or ownership of the explosives shipment or that all protesters are formal Hezbollah members.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "Trump administration gives Somali refugees until mid-February to leave or face deportation",
+      "source": "Reuters https://www.reuters.com/legal/government/us-homeland-security-gives-somali-refugees-two-months-leave-2026-12-22/; Star Tribune https://www.startribune.com/in-a-year-of-fear-deportation-order-is-another-blow-for-somali-minnesotans/601949628",
+      "date": "2026-12-22",
+      "claim_summary": "DHS says more than 4,400 Somali refugees without green cards must self-deport by February 15 or face removal after Rubio's foreign-policy determination; Minnesota's large Somali community is highlighted amid prior ICE operations.",
+      "mission_relevance": "Local Minnesota political and cultural claim involving a Muslim-majority immigrant community, immigration enforcement, and accusations of fraud or non-integration versus refugee protections.",
+      "limits": "Legal challenge filed; does not establish individual criminality or that all affected persons failed to integrate; numbers are administration figures.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "27 independent abortion clinics closed in 2026, most in states with abortion access",
+      "source": "Stateline https://stateline.org/2026/12/08/27-independent-clinics-shuttered-in-2026-most-in-states-with-abortion-rights/; Christian Post https://www.christianpost.com/news/abortion-clinics-keep-closing-even-in-pro-abortion-states-report.html",
+      "date": "2026-12-08",
+      "claim_summary": "Abortion Care Network reports 27 independent clinics closed in 2026 (127 since Dobbs), with 20 in states that protect abortion access, citing bans, funding, and operational challenges.",
+      "mission_relevance": "Documents contraction of abortion infrastructure even where legal, under progressive framing of access needs versus financial and regulatory realities.",
+      "limits": "Self-reported by advocacy network; does not establish net capacity change after new clinic openings or that closures were caused solely by policy.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "Jezebel and Intercept coverage frames Morrison appointment as win for reproductive freedom and critiques post-Netanyahu Israel",
+      "source": "Jezebel https://www.jezebel.com/some-good-news-amy-klobuchar-appoints-ob-gyn-to-replace-her-senate-seat; The Intercept https://theintercept.com/2026/12/17/eisenkot-netanyahu-israel-change-democrats/",
+      "date": "2026-12-21",
+      "claim_summary": "Jezebel celebrates Morrison as the first OB-GYN with 'unshakable commitment to reproductive freedom' in the Senate; Intercept argues media and Democrats are laundering Eisenkot despite his prior war-cabinet role in what it labels a genocide.",
+      "mission_relevance": "Priority left-leaning outlets advancing abortion-rights and anti-Israel framings that the mission tracks for factual and ethical response.",
+      "limits": "Opinion and advocacy framing; does not supply primary casualty data or medical outcomes.",
+      "suggested_action": "candidate"
+    }
+  ]
+}
