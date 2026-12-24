@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-24",
+  "items": [
+    {
+      "headline": "Israeli strike kills two in Gaza as children’s hospital generator fails",
+      "source": "Al Jazeera - https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails",
+      "date": "2026-12-24",
+      "claim_summary": "An Israeli strike killed a Palestinian man and his wife and wounded their children in Khan Younis; a children’s hospital generator failed due to lack of parts; Gaza Health Ministry reports 1,833 killed since the October 2025 ceasefire.",
+      "mission_relevance": "Muslim-source war reporting frames ongoing Israeli operations against Hamas as violations amid contested casualty figures from Hamas-run authorities, relevant to claims about war ethics and just war versus political narratives opposing Christian just-war principles.",
+      "limits": "Casualty numbers and strike characterizations rely on Gaza Health Ministry (Hamas-affiliated) and medical sources; Israeli military claims targeted a Hamas fighter; independent verification of identities, civilian status, or generator failure causation not established by the source.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Attorney General Ellison secures victory protecting Title X family planning services",
+      "source": "Minnesota Attorney General - https://www.ag.state.mn.us/Office/Communications/2026/12/21_TitleX.asp",
+      "date": "2026-12-21",
+      "claim_summary": "Federal judge blocked Trump administration conditions on Title X grants that would require alignment with priorities including promoting marriage and parenthood over contraception and nondiscrimination including for transgender patients.",
+      "mission_relevance": "Local Minnesota progressive victory against federal policies that prioritize traditional family formation and parental roles, which align more closely with Christian ethics on marriage, parenthood, and sex, in favor of unrestricted contraception and gender ideology.",
+      "limits": "Ruling is from one district court and subject to appeal; source is the winning party's press release framing conditions as 'far-right ideology' and 'antiquated'; does not establish that the conditions were unlawful under final appellate review.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "27 Independent Abortion Clinics Were Forced to Close Their Doors in 2026",
+      "source": "Ms. Magazine - https://msmagazine.com/2026/12/23/2026-abortion-clinic-closures/",
+      "date": "2026-12-23",
+      "claim_summary": "Abortion Care Network reports 27 independent clinics closed in 2026 (20 in states where abortion remains largely legal), bringing post-Dobbs closures to 127, while independent clinics provided 58% of U.S. abortions.",
+      "mission_relevance": "Progressive feminist outlet highlights ongoing clinic closures even in permissive states due to economic and logistical pressures, relevant to assessing the sustainability of the abortion industry against Christian claims that abortion is not a viable or ethical form of 'healthcare'.",
+      "limits": "Numbers come from Abortion Care Network's own report; 'forced to close' framing attributes causes to bans and 'extremism' without independent audit of financials; does not establish net loss in abortion access or total procedure volume.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "California judge rules anti-abortion centers’ claims that abortion pill can be reversed are false",
+      "source": "Associated Press via MedPage Today - https://www.medpagetoday.com/obgyn/abortion/124329",
+      "date": "2026-12-17",
+      "claim_summary": "Alameda County judge ruled Heartbeat International and RealOptions made false and misleading commercial speech by promoting abortion pill reversal (progesterone protocol) as effective, imposing over $1 million in penalties and restricting use of the phrase.",
+      "mission_relevance": "Legal action against Christian pro-life pregnancy centers restricts speech about a protocol claimed to reverse medication abortion, testing free speech and scientific claims in the abortion debate against Christian ethics affirming the value of unborn life and options to continue pregnancy.",
+      "limits": "Ruling is tentative pending objections and subject to appeal; based on trial evidence the judge found insufficient scientific support; source reports no patient complaints of harm were proven; does not establish that the protocol is impossible or that all related speech is unprotected.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Minnesota Democrats revive push for state Equal Rights Amendment including pregnancy outcomes and gender identity",
+      "source": "Minnesota Reformer / St. Cloud Times - https://www.sctimes.com/story/news/local/minnesota/2026/11/16/minnesota-democrats-revive-push-for-state-equal-rights-amendment-excluding-religion/92756325007/",
+      "date": "2026-11-16",
+      "claim_summary": "DFL lawmakers and advocates plan to pass legislation in the 2027 session placing on the 2028 ballot a constitutional amendment barring discrimination based on race, sex (including pregnancy decisions/outcomes), gender identity, and related categories.",
+      "mission_relevance": "Local progressive effort to constitutionalize abortion rights and gender identity protections, which critics argue would override religious liberty and traditional Christian understandings of sex, marriage, and the protection of the unborn.",
+      "limits": "Article is from November; final bill language and passage not yet occurred; source notes prior failure due to internal disagreements; does not establish voter approval or legal effects on religious freedom claims.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "Montana’s Top Court Invalidates Medicaid Limits for Abortions",
+      "source": "Bloomberg Law - https://news.bloomberglaw.com/health-law-and-business/montanas-top-court-invalidates-medicaid-limits-for-abortions",
+      "date": "2026-12-23",
+      "claim_summary": "Montana Supreme Court ruled that state Medicaid limits on medically necessary abortions violate the state constitution’s privacy and equal protection provisions, permanently blocking them.",
+      "mission_relevance": "State high court decision expands taxpayer-funded abortion access under privacy rights, relevant to Christian ethical claims that public funds should not underwrite elective or expansive abortion contrary to the sanctity of life.",
+      "limits": "Applies only to Montana law; 'medically necessary' definition not detailed in summary; contrasts with federal Hyde Amendment limits; source is legal reporting without full opinion text.",
+      "suggested_action": "hold"
+    }
+  ]
+}
