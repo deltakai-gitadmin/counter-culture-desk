@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "headline": "Texas hospital must face wrongful death claims in lawsuit over state abortion ban",
+      "source": "Reuters https://www.reuters.com/legal/government/texas-hospital-must-face-wrongful-death-claims-lawsuit-over-state-abortion-ban-2026-12-21/",
+      "date": "2026-12-21",
+      "claim_summary": "A Texas judge ruled that Bexar County Hospital District must face wrongful-death claims alleging a woman died because doctors refused an abortion for severe preeclampsia out of fear of the state's near-total ban.",
+      "mission_relevance": "Directly engages abortion ethics, medical judgment under restrictive laws, and claims that bans cause maternal deaths; relevant to Christian teaching on the sanctity of unborn life and truthfulness of causal claims about abortion policy.",
+      "limits": "Ruling is procedural (denies immunity/dismissal); does not establish that the ban caused the death, that an abortion was legally required or medically indicated, or that doctors violated standard of care; family's factual account is contested and litigation is ongoing.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Austin-area hospitals cleared of wrongdoing in federal miscarriage investigation",
+      "source": "Texas Tribune / AP https://www.texastribune.org/2026/12/21/texas-abortion-miscarriage-lawsuit-st-davids-baylor-scott-white",
+      "date": "2026-12-22",
+      "claim_summary": "Federal investigators found two Austin-area hospitals in substantial compliance with EMTALA after a complaint that they turned away a miscarrying patient; they noted monitoring shortcomings but cleared the primary allegation.",
+      "mission_relevance": "Counters narratives that abortion bans systematically deny miscarriage care; relevant to evaluating claims of medical harm used to oppose laws protecting unborn life.",
+      "limits": "Investigation found some monitoring deficiencies unrelated to the core complaint; does not address other reported cases or establish that all miscarriage care proceeds without delay under the ban; patient account of delays remains her testimony.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+      "source": "Al Jazeera https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
+      "date": "2026-12-26",
+      "claim_summary": "Al Jazeera reports Israeli strikes and gunfire killed at least four Palestinians and wounded a girl on December 26, framing the actions as daily violations of a prior ceasefire and citing cumulative post-ceasefire and overall war casualty figures from local health officials.",
+      "mission_relevance": "Priority Muslim-source framing of the Israel-Hamas conflict as ongoing genocidal war and ceasefire violation; relevant to assessing wartime claims, targeting distinctions, and selective narratives against Christian just-war and truth standards.",
+      "limits": "Casualty figures and intent characterizations rely on Gaza health ministry / local sources without independent verification in the piece; Israeli statement claims the killed individuals were terrorists who crossed the yellow line and posed an immediate threat; does not establish overall compliance rates or distinguish combatant from civilian status.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "Pope Leo Decries Plight Of Unborn Children, Victims Of War In Christmas Message",
+      "source": "Daily Caller / Vatican Urbi et Orbi https://dailycaller.com/2026/12/25/pope-leo-abortion-gaza-ukraine-christmas-message-urbi-orbi/",
+      "date": "2026-12-25",
+      "claim_summary": "In his Christmas Urbi et Orbi address, Pope Leo XIV lamented the darkness surrounding children denied the right to be born as well as the suffering of children in Ukraine, Gaza, and Sudan.",
+      "mission_relevance": "Explicit Christian moral voice linking the unborn and war victims under the light of the Incarnation; directly relevant to biblical ethics on life, peace, and the dignity of children against cultural and political claims that treat abortion or selective war narratives as settled progress.",
+      "limits": "Papal address is theological and pastoral; does not adjudicate specific military targeting, casualty numbers, or legal status of any conflict; does not claim equivalence between abortion and wartime deaths.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "Klobuchar taps former lawmakers, Mankato superintendent for cabinet posts",
+      "source": "Star Tribune https://www.startribune.com/amy-klobuchar-mn-cabinet-picks/601953369",
+      "date": "2026-12-23",
+      "claim_summary": "Gov.-elect Amy Klobuchar named Mankato superintendent Paul Peterson to lead the Minnesota Department of Education and former House Majority Leader Ryan Winkler to head Children, Youth and Families, while retaining some Walz-era officials and citing fraud-detection work in one appointment.",
+      "mission_relevance": "Local Minnesota political transition affecting education and child-welfare agencies amid documented fraud scandals in human-services programs; relevant to oversight of institutions that shape cultural and ethical formation of the next generation.",
+      "limits": "Appointment announcements do not establish policy direction on contested issues such as sex education, gender ideology, or abortion counseling in schools; fraud-detection mention is limited to one appointee’s prior legislative advocacy and does not quantify residual risk or new controls.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Gov. Josh Shapiro stirs outrage for timing of Medicare-funded abortion announcement",
+      "source": "Christian Post https://www.christianpost.com/news/josh-shapiro-stirs-outrage-for-medicare-funded-abortion.html",
+      "date": "2026-12-21",
+      "claim_summary": "Pennsylvania Gov. Josh Shapiro announced that state Medicaid will cover medically necessary abortions (permitted through 23 weeks under state law) following a court ruling, with critics objecting to the Christmas-season timing.",
+      "mission_relevance": "Public funding of elective abortion as a claimed equity measure; relevant to Christian ethics on the use of taxpayer resources for ending unborn life and to progressive framing that treats abortion as essential health care.",
+      "limits": "Announcement implements a prior court decision striking the previous funding ban; does not establish medical necessity criteria beyond state law or quantify expected utilization; timing critique is interpretive.",
+      "suggested_action": "candidate"
+    }
+  ]
+}
