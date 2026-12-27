@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-27",
+  "items": [
+    {
+      "headline": "Netanyahu refuses to accept election defeat, stokes violent anti-government protests in Tel Aviv",
+      "source": "The Washington Post https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/; AP https://apnews.com/article/mideast-israel-gaza-yemen-saudi-iran-27-december-2026-06b9ffa293c44917b64384025629e09f; CNN https://www.cnn.com/2026/12/27/middleeast/eisenkot-firm-hand-netanyahu-protests-intl; Reuters; CBS; Al Jazeera",
+      "date": "2026-12-27",
+      "claim_summary": "Former Prime Minister Benjamin Netanyahu is refusing to accept the December election results that installed Gadi Eisenkot, whose minority government relies in part on Arab parties, and is urging supporters into protests that have turned violent with highway blockades, attacks on police, and anti-Arab rhetoric.",
+      "mission_relevance": "Touches war, political claims about Israeli legitimacy, and framing that can be used against Jewish self-government or to inflame anti-Christian/anti-Jewish narratives; mainstream and Muslim sources emphasize the unrest while Eisenkot pledges a firm response.",
+      "limits": "Sources report police numbers of arrests and injuries but do not establish Netanyahu’s personal orchestration of specific acts of violence or that the new government is illegitimate under Israeli law; anti-Arab chants are reported but not quantified as the dominant message.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "Al Jazeera and Middle East Eye report continued Israeli strikes, Gaza doctor detention, and Christmas Eve attack near church",
+      "source": "Al Jazeera https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know; https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl; Middle East Eye https://www.middleeasteye.net/news/israel-strikes-hit-gaza-near-church-christians-mark-christmas-eve",
+      "date": "2026-12-27",
+      "claim_summary": "Muslim-source outlets state that Israeli forces continue near-daily attacks killing Palestinians (citing Gaza Health Ministry figures of ~1,800+ since the October 2025 ceasefire and ~75,000 total), hold pediatrician Hussam Abu Safia without charge, and struck near the Holy Family Church on Christmas Eve while Christians gathered.",
+      "mission_relevance": "Priority Muslim sources advancing genocide and collective-punishment claims that stand against Christian ethics of truth-telling about war, just defense, and the status of non-combatants; also touches Christian presence in Gaza.",
+      "limits": "Casualty figures come from the Hamas-run Gaza Health Ministry and are contested; Israeli military statements on specific incidents (e.g., militants crossing the Yellow Line) are not independently verified in these reports; church-adjacent strike does not establish intentional targeting of worshippers.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Hegseth appoints adviser who called abortion 'demonic human sacrifice' to run Pentagon religious affairs office",
+      "source": "The Intercept https://theintercept.com/2026/12/24/pete-hegseth-ryan-higgins-christian-nationalism-pentagon/",
+      "date": "2026-12-24",
+      "claim_summary": "Defense Secretary Pete Hegseth named Ryan Higgins, a senior adviser who has described abortion as 'demonic human sacrifice' and equated its defense to euphemisms for Nazi camps, to direct a newly created Office of Religious Affairs.",
+      "mission_relevance": "Directly engages abortion ethics, Christian language in public office, and progressive framing of Christian conviction as dangerous 'Christian nationalism' that fails to hold (or attacks) biblical teaching on the unborn.",
+      "limits": "The Intercept report does not quote the full context of Higgins’s posts beyond the cited phrases, nor does it establish that the office’s mandate includes directing religious practice; appointment itself is public.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "Jezebel celebrates Klobuchar’s appointment of pro-abortion OB-GYN Kelly Morrison to U.S. Senate",
+      "source": "Jezebel https://www.jezebel.com/some-good-news-amy-klobuchar-appoints-ob-gyn-to-replace-her-senate-seat",
+      "date": "2026-12-21",
+      "claim_summary": "Jezebel frames Minnesota Gov.-elect Amy Klobuchar’s selection of Rep. Kelly Morrison (an OB-GYN who supports abortion through pregnancy and opposed born-alive protections) as 'good news' for 'reproductive freedom' and the first such Democrat in the Senate.",
+      "mission_relevance": "Priority pro-feminism outlet celebrating expanded abortion access in Minnesota and Congress against Christian ethics that protect the unborn; local Minnesota political edge.",
+      "limits": "Does not establish Morrison’s full legislative record beyond the cited votes and statements; appointment is interim until a 2027 special election.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "Abortion providers’ group rejects Democrats’ plan to restore Roe as insufficient",
+      "source": "The Intercept https://theintercept.com/2026/12/16/abortion-democrats-roe-wade-womens-health/",
+      "date": "2026-12-16",
+      "claim_summary": "A leading abortion providers’ group argues that the Women’s Health Protection Act (the Democrats’ signature post-midterm effort) fails because it retains a viability limit and does not go far enough toward unrestricted access and insurance coverage.",
+      "mission_relevance": "Shows progressive demand for abortion without gestational limits, standing against Christian teaching that the unborn are persons from conception and against even the Roe-era framework.",
+      "limits": "Represents one advocacy group’s position; does not establish that the full Democratic caucus has abandoned viability language or that the bill will pass.",
+      "suggested_action": "hold"
+    }
+  ]
+}
