@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-28",
+  "items": [
+    {
+      "headline": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
+      "source": "Al Jazeera (https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail)",
+      "date": "2026-12-28",
+      "claim_summary": "Al Jazeera reports the Gaza death toll has reached 75,000 according to the Hamas-run Health Ministry amid ongoing Israeli attacks it describes as violations of a ceasefire, with hospital generators failing due to fuel shortages.",
+      "mission_relevance": "Primary Muslim-source framing of the Israel-Gaza war as genocidal, with casualty and humanitarian claims that require fact-checking against Christian ethics on war, just defense, and truth-telling.",
+      "limits": "Casualty figures and 'genocide' characterization come from Hamas-administered Health Ministry and Al Jazeera framing; not independently verified; Israeli military responses and context of Hamas operations are not detailed.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Over 6,500 miscarriages recorded in Gaza in 9 months amid fallout from Israeli genocide",
+      "source": "Anadolu Agency (https://www.anews.com.tr/middle-east/2026/12/26/over-6500-miscarriages-recorded-in-gaza-in-9-months-amid-fallout-from-israeli-genocide)",
+      "date": "2026-12-26",
+      "claim_summary": "Gaza's Health Ministry, via Anadolu, claims more than 6,500 miscarriages from January to September 2026, attributing the rise to Israeli actions destroying healthcare and creating conditions of war.",
+      "mission_relevance": "Links war reporting from Muslim outlets to pregnancy loss, intersecting abortion discourse and claims of systemic harm that challenge or distort biblical views of life and conflict.",
+      "limits": "Figures are from the Hamas-run ministry and not independently verified; causation is asserted as 'genocide' without detailed medical or comparative data; no Israeli response included.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Minnesota’s trailblazing trans lawmaker has her sights set on an ERA in 2027",
+      "source": "Star Tribune (https://www.startribune.com/mn-transgender-lgbtq-rights-equality-progressivism/601939334)",
+      "date": "2026-12-10",
+      "claim_summary": "Star Tribune column profiles DFL Rep. Leigh Finke, Minnesota's first transgender legislator, who is prioritizing a 2027 push for a state Equal Rights Amendment that would include protections for gender identity and pregnancy decisions.",
+      "mission_relevance": "Local Minnesota progressive politics advancing gender ideology and abortion rights into the state constitution, conflicting with Christian anthropology and ethics on sex and life.",
+      "limits": "Opinion column; does not establish the final legislative language or voter support; frames opposition primarily as 'transphobia'.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Klobuchar names Kelly Morrison to replace her in US Senate",
+      "source": "CNN (https://www.cnn.com/2026/12/21/politics/klobuchar-kelly-morrison-senate-minnesota)",
+      "date": "2026-12-21",
+      "claim_summary": "Gov.-elect Amy Klobuchar appointed Rep. Kelly Morrison, an OB-GYN known for strong abortion-rights advocacy and sponsorship of related Minnesota legislation, to fill her U.S. Senate seat.",
+      "mission_relevance": "Minnesota political appointment elevates a physician-legislator with a record of expanding abortion access, relevant to state and national claims on reproductive ethics versus Christian teaching on life.",
+      "limits": "Describes the appointment and record; does not establish future votes or policy outcomes; GOP criticism is noted but not analyzed.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "27 Independent Abortion Clinics Were Forced to Close Their Doors in 2026",
+      "source": "Ms. Magazine (https://msmagazine.com/2026/12/23/2026-abortion-clinic-closures/)",
+      "date": "2026-12-23",
+      "claim_summary": "Ms. Magazine reports that 27 independent abortion clinics closed in 2026, with 20 in states where abortion remains largely legal, citing economic pressures and post-Dobbs restrictions according to the Abortion Care Network.",
+      "mission_relevance": "Pro-abortion outlet framing clinic closures as access crises in 'friendly' states, relevant to ongoing debates over abortion legality, economics, and Christian pro-life claims.",
+      "limits": "Data self-reported by the Abortion Care Network membership association; does not establish overall abortion numbers or independent verification of causes; new openings are noted but secondary.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "MAGA Flips Out After Olivia Rodrigo Points Out Repro Rights Has Gone Downhill in Her Lifetime",
+      "source": "Jezebel (https://www.jezebel.com/maga-flips-out-after-olivia-rodrigo-points-out-repro-rights-has-gone-downhill-in-her-lifetime)",
+      "date": "2026-12-22",
+      "claim_summary": "Jezebel covers pop star Olivia Rodrigo stating that women had more bodily autonomy in the 1990s under Roe, framing post-Dobbs abortion restrictions as a regression, with critical responses from conservative commentators.",
+      "mission_relevance": "Pro-feminism outlet amplifying celebrity framing of abortion as a lost right, illustrating cultural claims against Christian ethics on the unborn.",
+      "limits": "Celebrity opinion piece; does not establish legal or historical accuracy of the comparison; 'MAGA' reactions are selective.",
+      "suggested_action": "hold"
+    }
+  ]
+}
