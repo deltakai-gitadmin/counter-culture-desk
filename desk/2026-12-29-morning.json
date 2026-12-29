@@ -1,1 +1,78 @@
-PLACEHOLDER_MORNING
+{
+  "date": "2026-12-29",
+  "type": "morning",
+  "items": [
+    {
+      "headline": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
+      "source": "Al Jazeera - https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail",
+      "date": "2026-12-28",
+      "claim_summary": "Gaza’s Health Ministry reports the death toll from Israel’s war has reached 75,000 after two more killings, framing the conflict as genocidal while noting continued attacks despite a ceasefire and hospital generator failures.",
+      "mission_relevance": "Priority Muslim source advances a contested 'genocide' narrative on the Israel-Gaza war, a core topic for biblical and historical scrutiny of claims about just war, civilian casualties, and anti-Christian actors.",
+      "limits": "Death figures come solely from the Hamas-run Gaza Health Ministry; 'genocidal' is editorial framing not established by independent verification or international legal findings in the report. No primary Israeli or neutral casualty confirmation provided.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Gaza hospitals face ‘comprehensive collapse’ as Israel siege deepens power crisis",
+      "source": "Middle East Eye - https://www.middleeasteye.net/news/health-authorities-warn-comprehensive-collapse-gazas-hospitals-third-generator-fails",
+      "date": "2026-12-28",
+      "claim_summary": "Palestinian health authorities warn of comprehensive collapse of Gaza hospitals after generator failures attributed to Israel’s siege restricting fuel, spare parts, and aid.",
+      "mission_relevance": "Muslim-source reporting on the Gaza war emphasizes Israeli responsibility for humanitarian crisis, relevant to evaluating claims of collective punishment versus security measures in ongoing conflict.",
+      "limits": "Relies on Gaza Health Ministry statements; does not detail Hamas governance, diversion of resources, or prior infrastructure status. 'Siege' framing is contested.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Leading Abortion Group Rejects Democrats’ Plan to Restore Roe “Status Quo”",
+      "source": "The Intercept - https://theintercept.com/2026/12/16/abortion-democrats-roe-wade-womens-health/",
+      "date": "2026-12-16",
+      "claim_summary": "A leading abortion providers’ group argues that Democratic efforts to codify Roe v. Wade protections do not go far enough because they retain viability limits, calling instead for elimination of gestational restrictions.",
+      "mission_relevance": "Left-leaning outlet highlights progressive abortion advocacy rejecting any limits on the procedure, directly opposing Christian ethical teaching on the sanctity of unborn life.",
+      "limits": "Reports the group's position; does not establish medical consensus, polling data on public support for unlimited abortion, or legislative prospects.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "Federal judge blocks Trump administration conditions for Title X grant funding",
+      "source": "The Washington Post / Reuters - https://www.washingtonpost.com/national/2026/12/22/title-x-grant-conditions-family-planning/302aa0e0-fe5f-11f1-80de-af242cb53285_story.html",
+      "date": "2026-12-22",
+      "claim_summary": "A federal judge blocked the Trump administration from imposing conditions on Title X family planning grants requiring recipients to align with positions on binary sex, DEI elimination, and preference for abstinence/natural family planning over contraception.",
+      "mission_relevance": "Mainstream reporting on judicial restraint of efforts to align federal family-planning funds with biological reality and away from progressive gender and contraception norms, touching Christian ethics on sex and marriage.",
+      "limits": "Reports the ruling and lawsuit claims; does not establish the legality of the conditions or the outcomes of the underlying policy debate. Title X cannot fund abortion under existing law.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Texas hospital must face wrongful death claims in lawsuit over state abortion ban",
+      "source": "Reuters - https://www.reuters.com/legal/government/texas-hospital-must-face-wrongful-death-claims-lawsuit-over-state-abortion-ban-2026-12-21/",
+      "date": "2026-12-21",
+      "claim_summary": "A Texas judge ruled that a public hospital must face wrongful-death claims alleging a woman died because doctors refused an abortion out of fear of the state’s near-total ban.",
+      "mission_relevance": "Mainstream coverage of legal challenges to state abortion restrictions, relevant to evaluating claims that protective laws cause maternal deaths versus medical or other factors.",
+      "limits": "Does not establish that an abortion would have saved the patient or that the ban caused the death; the case continues and broader challenges to the laws remain. Incoming Democratic AG may shape response.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "Emboldened congressional Democrats are eager to reshape the Supreme Court",
+      "source": "The Washington Post - https://www.washingtonpost.com/politics/2026/12/28/emboldened-congressional-democrats-are-eager-reshape-supreme-court/",
+      "date": "2026-12-28",
+      "claim_summary": "Democratic lawmakers, emboldened by midterm gains, are preparing efforts to impose term limits, expand the Court, or otherwise restructure it after rulings on abortion, guns, and related issues.",
+      "mission_relevance": "Reporting on progressive efforts to alter the Court following decisions upholding biological sex distinctions, abortion limits, and other outcomes aligned with traditional ethics.",
+      "limits": "Describes legislative intentions and political dynamics; does not establish that such changes will pass or that prior Court rulings were illegitimate. Presidential veto remains a barrier.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "Nick Shirley takes victory lap after year chasing fraud",
+      "source": "Fox News (on independent journalist Nick Shirley, X/YouTube) - https://www.foxnews.com/media/nick-shirley-takes-victory-lap-after-year-chasing-fraud",
+      "date": "2026-12-27",
+      "claim_summary": "Independent journalist Nick Shirley claims his Minnesota fraud exposé videos received billions of views, contributed to ending Gov. Tim Walz’s career, and spurred national attention to daycare and healthcare fraud.",
+      "mission_relevance": "Independent reporting on alleged large-scale fraud in Minnesota social programs, relevant to stewardship, truth-telling, and political accountability claims that intersect with progressive governance narratives.",
+      "limits": "Shirley’s attribution of political outcomes is his claim; prior mainstream and local reporting on fraud existed. Some earlier specific claims were corrected by Shirley. Does not establish the full scale or legal findings.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Minnesota's trailblazing trans lawmaker has her sights set on an ERA in 2027",
+      "source": "Star Tribune - https://www.startribune.com/mn-transgender-lgbtq-rights-equality-progressivism/601939334/",
+      "date": "2026-12-10",
+      "claim_summary": "DFL state Rep. Leigh Finke, Minnesota’s first transgender woman elected to the Legislature, is prioritizing passage of a state Equal Rights Amendment to enshrine equality, including against what she describes as Trump-era dismantling of LGBTQ and DEI protections.",
+      "mission_relevance": "Local Minnesota coverage of gender-ideology advancement in state politics via a constitutional amendment, touching Christian teaching on sex as binary and created.",
+      "limits": "Profiles the lawmaker’s agenda; does not establish voter support for the ERA version or resolve biological definitions of sex. Prior versions differed between chambers.",
+      "suggested_action": "hold"
+    }
+  ]
+}
