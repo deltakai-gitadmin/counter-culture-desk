@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-30",
+  "items": [
+    {
+      "headline": "FDA review, post-election power shifts to shape US abortion battles in 2027",
+      "source": "Reuters - https://www.reuters.com/legal/government/fda-review-post-election-power-shifts-shape-us-abortion-battles-2027-2026-12-30/",
+      "date": "2026-12-30",
+      "claim_summary": "Republican-led states expanded restrictions on abortion services including medication abortion in 2026, with pending lawsuits and an FDA safety review of mifepristone that could reverse mail-order and telehealth rules by March 2027.",
+      "mission_relevance": "Directly concerns abortion access, chemical abortion pills used in over 60% of U.S. abortions, state shield laws, and regulatory fights that treat the unborn as disposable rather than persons under Christian ethics.",
+      "limits": "Does not establish the medical safety or efficacy conclusions of the pending FDA review; does not prove that current mifepristone rules cause harm or that state restrictions will survive litigation; outcome of midterms and review is prospective.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Death toll in Israel’s genocidal war on Gaza rises to 75,000 / Number of Palestinians killed in Gaza passes 75,000",
+      "source": "Al Jazeera - https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail ; Middle East Eye - https://www.middleeasteye.net/news/gaza-genocide-death-toll-exceeds-75000-israel-kills-doctor ; The Guardian - https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+      "date": "2026-12-29",
+      "claim_summary": "Gaza's Hamas-run health ministry reports the death toll from Israel's war has surpassed 75,000, with continued killings under a new prime minister despite a October 2025 ceasefire; Muslim and progressive sources label the campaign a 'genocidal war.'",
+      "mission_relevance": "War and political claims about Israel-Palestine that frequently invert aggressor and victim, frame defensive operations after the October 7 2023 Hamas massacre as genocide, and oppose Christian historical and ethical frameworks for just war and truth-telling.",
+      "limits": "Toll comes from Hamas-controlled ministry; figures do not distinguish combatants from civilians, exclude indirect deaths from disease or cold, cannot be fully independently verified due to access restrictions, and the 'genocide' label is contested legal and factual characterization rather than established fact.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Ohio Supreme Court upholds state ban on hormone therapy and puberty blockers for trans youth",
+      "source": "The Washington Post / Reuters / Columbus Dispatch - https://www.reuters.com/legal/government/ohio-supreme-court-upholds-ban-gender-transition-drugs-minors-2026-12-19/ ; https://www.dispatch.com/story/news/politics/courts/2026/12/19/ohio-supreme-court-upholds-ban-on-gender-affirming-care-for-transgender-minors-safe-act-hb-68/93308791007/",
+      "date": "2026-12-19",
+      "claim_summary": "Ohio's Supreme Court ruled 6-1 that the state's SAFE Act banning puberty blockers, cross-sex hormones, and surgeries for minors for gender transition is constitutional, reversing a lower court that had blocked it.",
+      "mission_relevance": "Concerns the medicalization of minors for gender transition, which progressive outlets treat as established care while Christian ethics and biological reality treat sex as binary and such interventions as experimental and harmful.",
+      "limits": "Ruling addresses state constitutional claims only; does not resolve federal challenges, long-term medical outcomes, or the scientific evidence base for the interventions; remaining claims return to lower court.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "Ilhan Omar faces federal scrutiny but little political fallout at home / Subpoena fight reveals sweeping inquiry",
+      "source": "Minnesota Star Tribune - https://www.startribune.com/ilhan-omar-faces-federal-scrutiny-but-little-political-fallout-at-home/601946247 ; https://www.startribune.com/subpoena-fight-reveals-a-sweeping-federal-inquiry-into-ilhan-omar/601955422 ; Fox News - https://www.foxnews.com/politics/doj-intensifies-criminal-probe-rep-ilhan-omar-citizenship-relative-fights-subpoena",
+      "date": "2026-12-28",
+      "claim_summary": "Federal investigators have issued at least 80 grand jury subpoenas in a probe of Rep. Ilhan Omar's immigration history and finances, following an October search of her home; no charges have been filed, and she continues to win strong local support.",
+      "mission_relevance": "Minnesota political figure and Muslim congresswoman under investigation for alleged immigration fraud and related claims that touch truth-telling, identity, and political power networks relevant to local civic integrity.",
+      "limits": "No charges have been filed; prior Minnesota inquiry was closed without indictment due to statute of limitations; many details remain sealed; Omar denies wrongdoing and calls the probe political.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "At least 27 independent abortion clinics shutter",
+      "source": "Abortion Care Network report via local and national reporting - https://elkodaily.com/article_c21dab68-3634-5962-9197-a9e21120ee60.html",
+      "date": "2026-12-28",
+      "claim_summary": "At least 27 independent abortion clinics closed in 2026 (bringing total closures since Dobbs to 127), even as some new clinics opened and independent providers continue to perform the majority of later abortions.",
+      "mission_relevance": "Documents practical contraction of the abortion industry alongside ongoing access claims, relevant to the cultural and political battle over the unborn.",
+      "limits": "Data from industry association; does not establish net reduction in abortions performed (telehealth and mail-order continue); does not prove clinics closed solely due to laws rather than funding or demand.",
+      "suggested_action": "hold"
+    }
+  ]
+}
