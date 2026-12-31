@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "headline": "FDA review, post-election power shifts to shape US abortion battles in 2027",
+      "source": "Reuters https://www.reuters.com/legal/government/fda-review-post-election-power-shifts-shape-us-abortion-battles-2027-2026-12-30/",
+      "date": "2026-12-30",
+      "claim_summary": "The FDA is preparing results of a mifepristone safety review that could reverse 2023 rules allowing remote prescribing and mail dispensing; Republican states continue restrictions while lawsuits over drug access and shield laws are pending, and midterm shifts may alter the 2027 landscape.",
+      "mission_relevance": "Directly concerns abortion access via medication (over 60% of US abortions), a core issue of Christian ethics on the sanctity of unborn life; involves policy claims about safety and access that require factual and biblical scrutiny.",
+      "limits": "Does not establish the review findings (expected report by March); medical groups' safety claims are reported without independent verification here; no data on actual adverse events or causal links to restrictions.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "At least 27 independent abortion clinics closed in 2026, many in abortion-friendly states",
+      "source": "Stateline / Abortion Care Network https://madison.com/article_b6f6f414-6dd2-5fe0-8cc7-3b6b9cd92501.html",
+      "date": "2026-12-29",
+      "claim_summary": "The Abortion Care Network reports 27 independent clinics closed in 2026 (total 127 since Dobbs), with 20 in states with permissive laws, citing financial and logistical pressures; independent clinics provide about 58% of US abortions.",
+      "mission_relevance": "Highlights continued operations and capacity for abortion post-Roe, including in progressive states; relevant to claims about access, 'healthcare,' and the persistence of abortion despite legal changes, opposing biblical protections for the unborn.",
+      "limits": "Report from advocacy group for providers; does not detail individual clinic reasons beyond general pressures or verify all closures independently; does not establish net abortion numbers (other reports note trends up via pills).",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Minnesota DFL renews push for Equal Rights Amendment including abortion and gender identity",
+      "source": "Minnesota Reformer / Star Tribune https://www.startribune.com/mn-transgender-lgbtq-rights-equality-progressivism/601939334",
+      "date": "2026-12-10",
+      "claim_summary": "With a new DFL trifecta, lawmakers and advocates plan to pass a state ERA for 2028 ballot that would constitutionally protect against discrimination based on race, sex, gender identity, and pregnancy outcomes including abortion decisions.",
+      "mission_relevance": "Local Minnesota priority; seeks to lock in abortion access and gender-identity policies that conflict with Christian teaching on sex, marriage, and the protection of the unborn; elevates contested social claims to constitutional status.",
+      "limits": "Exact final ballot language not locked; does not establish voter support or legal effects under strict scrutiny; religion already protected separately, but critics note potential conflicts with religious freedom claims not resolved here.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+      "source": "The Guardian https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+      "date": "2026-12-29",
+      "claim_summary": "Gaza's Hamas-run health ministry says the death toll since 2023 exceeds 75,000, with continued killings (including a 10-year-old girl and a nurse) under new PM Gadi Eisenkot despite the October 2025 ceasefire; over 1,700 killed since the truce.",
+      "mission_relevance": "War claims involving civilian deaths and accusations of ongoing aggression; relevant to just-war ethics, historical context of Hamas attacks, and anti-Christian or anti-Israel framing common in left-leaning and Muslim sources; requires fact-checking of casualty figures and combatant/civilian distinctions.",
+      "limits": "Figures from Hamas-run ministry, not independently verified; does not distinguish combatants from civilians or confirm all deaths caused by Israeli action (includes possible unexploded ordnance, etc.); Israeli military statements on specific incidents (e.g., yellow line) not fully detailed here.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Leading Abortion Group Rejects Democrats’ Plan to Restore Roe “Status Quo”",
+      "source": "The Intercept https://theintercept.com/2026/12/16/abortion-democrats-roe-wade-womens-health/",
+      "date": "2026-12-16",
+      "claim_summary": "An abortion providers' group argues the Women's Health Protection Act does not go far enough because it retains fetal viability limits, calling Roe the floor not the ceiling and demanding no gestational limits, expanded provider protections, and insurance coverage.",
+      "mission_relevance": "Priority left-leaning source explicitly rejecting viability as a limit on abortion, framing unlimited access as the goal; opposes any residual recognition of unborn life, directly challenging Christian ethics on personhood and protection of the vulnerable.",
+      "limits": "Advocacy position of one group; does not establish public consensus or medical consensus on viability; bill text and political feasibility not fully analyzed.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "With killing of doctor, death toll of Israel's genocide in Gaza exceeds 75,000",
+      "source": "Middle East Eye https://www.middleeasteye.net/news/gaza-genocide-death-toll-exceeds-75000-israel-kills-doctor",
+      "date": "2026-12-29",
+      "claim_summary": "Middle East Eye reports the Gaza health ministry figure exceeding 75,000 and labels the conflict a genocide, citing continued daily assaults and specific killings including a medic and a 10-year-old.",
+      "mission_relevance": "Priority Muslim source using 'genocide' framing for the Israel-Hamas war; typical of outlets whose claims on war, civilian targeting, and historical narratives will be answered with biblical and factual scrutiny of just war, proportionality, and origins in the October 7 attack.",
+      "limits": "Uses contested 'genocide' label without legal determination; relies on Hamas-run health ministry figures; does not address Hamas tactics, human shields, or Israeli targeting claims in detail.",
+      "suggested_action": "research"
+    }
+  ]
+}
