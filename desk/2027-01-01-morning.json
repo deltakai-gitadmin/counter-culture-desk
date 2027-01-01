@@ -1,1 +1,67 @@
-PLACEHOLDER
+{
+  "items": [
+    {
+      "headline": "FDA review, post-election power shifts to shape US abortion battles in 2027",
+      "source": "Reuters - https://www.reuters.com/legal/government/fda-review-post-election-power-shifts-shape-us-abortion-battles-2027-2026-12-30/",
+      "date": "2026-12-30",
+      "claim_summary": "Republican-led states continued restricting abortion drugs in 2026 and plan more in 2027, while a Trump administration FDA safety review of mifepristone (expected report by March 2027) and Democratic gains in some states will reshape the legal landscape.",
+      "mission_relevance": "Directly concerns abortion access, chemical abortion (majority of US abortions), state vs federal policy, and ongoing ethical conflict over the unborn.",
+      "limits": "Reports expectations and ongoing lawsuits; does not establish safety outcomes of the review or predict legislative results.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "2027 Has Potential to Alter the Trajectory of Abortion Rights",
+      "source": "Truthout - https://truthout.org/articles/2027-has-potential-to-alter-the-trajectory-of-abortion-rights/",
+      "date": "2027-01-01",
+      "claim_summary": "Democratic midterm gains in several states create openings to expand abortion access and affordability in 2027, while the FDA mifepristone review is framed as an administration weapon against medication abortion.",
+      "mission_relevance": "Left-leaning framing of abortion as a rights trajectory to recover post-Roe, highlighting state-level Democratic plans and executive levers.",
+      "limits": "Advocacy piece; treats expansion as recovery of rights without addressing fetal status or ethical counterarguments.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "Leading Abortion Group Rejects Democrats’ Plan to Restore Roe “Status Quo”",
+      "source": "The Intercept - https://theintercept.com/2026/12/16/abortion-democrats-roe-wade-womens-health/",
+      "date": "2026-12-16",
+      "claim_summary": "An abortion providers’ group argues the Women’s Health Protection Act does not go far enough because it retains fetal viability limits and fails to eliminate other barriers to unrestricted access.",
+      "mission_relevance": "Shows progressive demand for abortion without gestational limits, rejecting even the Roe framework as insufficient.",
+      "limits": "Quotes advocacy positions; does not establish legal or medical necessity of eliminating viability limits.",
+      "suggested_action": "candidate"
+    },
+    {
+      "headline": "Palestinian Death Toll Surpasses 75,000; Gaza Says About Half Are Women and Children",
+      "source": "Jezebel - https://www.jezebel.com/palestinian-death-toll-surpasses-75000-gaza-says-about-half-are-women-and-children",
+      "date": "2026-12-29",
+      "claim_summary": "Gaza Health Ministry reports the death toll from the war has surpassed 75,000, with about half women and children, and more than 1,800 killed since the October 2025 ceasefire.",
+      "mission_relevance": "War casualty claims from a progressive outlet, emphasizing women and children, relevant to just-war ethics, civilian protection, and competing narratives on the Israel-Gaza conflict.",
+      "limits": "Relies on Gaza Health Ministry figures (Hamas-affiliated); does not independently verify combatant vs civilian distinction or total accuracy; Israeli military statements on specific incidents are noted as unelaborated.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+      "source": "Al Jazeera - https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty",
+      "date": "2026-12-25",
+      "claim_summary": "Gaza’s small Christian community marked Christmas with limited prayers amid ongoing Israeli attacks despite a ceasefire, with the Holy Family Church serving as shelter and reports of Christian deaths during the war.",
+      "mission_relevance": "Muslim-source coverage of Christians under fire in the Holy Land, touching persecution, war ethics, and the survival of Christian communities.",
+      "limits": "Frames events as ongoing genocide and ceasefire violations; does not detail Israeli justifications or full casualty breakdowns; Christian population figures are approximate.",
+      "suggested_action": "research"
+    },
+    {
+      "headline": "Abortion numbers stable in Minnesota amid federal funding instability",
+      "source": "Star Tribune - https://www.startribune.com/mn-abortion-numbers-2025/601946945",
+      "date": "2026-12-31",
+      "claim_summary": "Minnesota recorded 14,279 abortions in 2025 (100 fewer than 2024), with a record 70% medication abortions; clinics expanded telehealth access for out-of-state patients while facing federal funding threats.",
+      "mission_relevance": "Local Minnesota data on abortion volume and methods, relevant to state ethics, travel for abortion, and political efforts (including ERA push) to protect access.",
+      "limits": "Official MDH report; does not address reasons for stability or outcomes for the unborn.",
+      "suggested_action": "hold"
+    },
+    {
+      "headline": "Attorney General Bonta Launches New Notification Process to Strengthen Protections for Abortion and Gender-Affirming Care",
+      "source": "California Office of the Attorney General - https://oag.ca.gov/news/press-releases/attorney-general-bonta-launches-new-notification-process-strengthen-0",
+      "date": "2026-12-22",
+      "claim_summary": "California’s AB 1930, effective January 1, 2027, requires entities to notify the AG before producing records related to abortion or gender-affirming care in response to out-of-state subpoenas, to enable intervention under shield laws.",
+      "mission_relevance": "State-level protection of abortion and gender-affirming procedures against interstate enforcement, conflicting with Christian ethics on both.",
+      "limits": "Describes the new law; does not establish its constitutionality or practical effect on interstate disputes.",
+      "suggested_action": "research"
+    }
+  ]
+}
